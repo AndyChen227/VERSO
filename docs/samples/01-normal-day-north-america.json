@@ -1,0 +1,172 @@
+{
+  "title": "样本 1 · 普通日（North America）",
+  "edition": "North America",
+  "now": "2026-12-09T18:30:00",
+  "covers": "覆盖：普通条目、跨日续报条 + Earlier updates（含已退场的首发）、带 Follow-up 的旧续报、轻微勘误（原地）、重大反转勘误（新条 + 原卡 Corrected）、45 与 70 字符标题混排、Yesterday 分隔。",
+  "fictional": true,
+  "items": [
+    {
+      "id": "na-01",
+      "published_at": "2026-12-09T17:45:00",
+      "headline": "Senate passes bill requiring app stores to verify users’ ages",
+      "facts": "The Senate voted 61 to 38 on Wednesday to require Apple and Google to confirm the age of every new account on their app stores. Users under 16 would need a parent’s approval to download apps rated for older teens. Companies that fail to comply face fines of up to $50,000 per violation. The House passed a similar bill in October, but the two versions differ on how age data must be stored.",
+      "context": "If lawmakers reconcile the bills, the rules would take effect 18 months after signing. Several states already have their own age-check laws, which the federal bill would override.",
+      "sources": [
+        "Wire Service A",
+        "Wire Service B"
+      ]
+    },
+    {
+      "id": "na-02",
+      "event_id": "rail-strike",
+      "published_at": "2026-12-09T16:40:00",
+      "headline": "Rail unions ratify four-year contract, ending strike threat",
+      "facts": "After reaching a tentative deal with freight carriers on Tuesday night, members of the 12 largest rail unions voted to ratify the contract on Wednesday, with 71% in favor. The agreement raises wages 22% over four years and guarantees seven paid sick days. Carriers had warned that a strike would halt about 40% of U.S. long-distance freight. Trains that were held back since Monday will resume full service by Friday.",
+      "sources": [
+        "Wire Service A",
+        "Business Daily"
+      ],
+      "earlier_updates": [
+        {
+          "at": "2026-12-08T21:15:00",
+          "text": "Unions and the six largest freight carriers reached a tentative agreement two hours before the strike deadline, after the Labor Department brought both sides back to the table."
+        },
+        {
+          "at": "2026-12-07T10:00:00",
+          "text": "Twelve rail unions set a Dec. 9 strike date after contract talks collapsed over sick leave, raising the risk of the first national rail stoppage since 1992."
+        }
+      ]
+    },
+    {
+      "id": "na-03",
+      "published_at": "2026-12-09T15:20:00",
+      "headline": "Blizzard shuts I-90 across three Midwest states",
+      "facts": "A storm that dropped up to 26 inches of snow closed Interstate 90 from eastern South Dakota to western Wisconsin on Wednesday afternoon. State police reported more than 300 stranded vehicles and two deaths. About 180,000 homes and businesses lost power. Forecasters expect winds above 50 miles per hour to keep roads closed until at least Thursday evening. Schools in 40 districts will stay closed.",
+      "sources": [
+        "Weather Service",
+        "Wire Service B"
+      ]
+    },
+    {
+      "id": "na-04",
+      "published_at": "2026-12-09T14:10:00",
+      "correction": true,
+      "headline": "Canada has no plan to tax U.S. steel, contrary to earlier report",
+      "facts": "Earlier reports that Canada would impose 25% tariffs on U.S. steel from January were incorrect. Canada’s finance ministry said on Wednesday that the measure, described in a leaked draft, had been rejected by cabinet last week and was never adopted. No new tariffs on U.S. steel are planned. Shares of Canadian steelmakers, which rose this morning on the report, gave back most of their gains.",
+      "sources": [
+        "Government Statement",
+        "Business Daily"
+      ]
+    },
+    {
+      "id": "na-05",
+      "published_at": "2026-12-09T13:05:00",
+      "headline": "Mortgage rates fall to 5.9%, lowest since early 2023",
+      "facts": "The average 30-year fixed mortgage rate fell to 5.9% this week from 6.1% a week earlier, according to Freddie Mac. It is the first time rates have been below 6% in nearly four years. Applications to refinance rose 18% from the previous week. Home sales remain about 15% below their 2021 peak, as many owners are reluctant to give up older, cheaper loans.",
+      "sources": [
+        "Lender Survey",
+        "Industry Group"
+      ]
+    },
+    {
+      "id": "na-06",
+      "published_at": "2026-12-09T12:30:00",
+      "headline": "FDA approves first once-a-year injection to prevent HIV infection",
+      "facts": "The Food and Drug Administration approved a yearly injection that prevents HIV infection in adults and teenagers who weigh at least 77 pounds. In two clinical trials with about 5,000 participants, the shot cut new infections by 96% compared with daily pills. The drugmaker set a list price of $28,000 per dose. Current preventive options require a pill every day or a shot every two months.",
+      "context": "Public health officials say missed doses are the main reason prevention fails. A once-a-year shot could reach people who struggle to visit a clinic often.",
+      "sources": [
+        "Regulator Statement",
+        "Health Journal"
+      ]
+    },
+    {
+      "id": "na-07",
+      "published_at": "2026-12-09T11:05:00",
+      "correction": true,
+      "headline": "House committee advances federal data privacy bill in 34–20 vote",
+      "facts": "The House Energy and Commerce Committee voted 34 to 20 to send a national data privacy bill to the full House. The bill would let consumers see, correct and delete data that companies hold about them, and would ban the sale of location data without consent. It would replace most state privacy laws. A floor vote is not expected before February.",
+      "correction_note": "This story was corrected to fix the committee vote count, which was 34 to 20, not 32 to 22.",
+      "sources": [
+        "Policy Journal",
+        "Wire Service B"
+      ]
+    },
+    {
+      "id": "na-08",
+      "published_at": "2026-12-09T09:50:00",
+      "headline": "Mexico’s central bank cuts its key rate to 6.25%",
+      "facts": "Banco de México lowered its benchmark interest rate by a quarter point to 6.25% on Wednesday, its sixth cut this year. The bank said inflation had slowed to 3.4% in November, close to its 3% target. Two of five board members voted to hold rates steady, citing the peso’s 6% fall against the dollar since September. The next decision is due in February.",
+      "sources": [
+        "Central Bank Statement",
+        "Wire Service A"
+      ]
+    },
+    {
+      "id": "na-09",
+      "published_at": "2026-12-09T08:20:00",
+      "corrected": true,
+      "headline": "Canada to impose 25% tariffs on U.S. steel from January",
+      "facts": "Canada plans to impose a 25% tariff on steel imported from the United States starting Jan. 1, according to a draft government document seen by reporters. The measure would cover about $9 billion of annual imports and is described as a response to U.S. duties on Canadian aluminum. The finance ministry declined to comment on the document. Shares of Canadian steelmakers rose about 4% in early trading.",
+      "sources": [
+        "Business Daily"
+      ]
+    },
+    {
+      "id": "na-10",
+      "published_at": "2026-12-09T07:15:00",
+      "headline": "NASA delays crewed lunar flyby to 2027 after heat shield tests",
+      "facts": "NASA pushed back its next crewed mission around the moon from September 2026 to the spring of 2027. Engineers found that the capsule’s heat shield lost more material than expected in recent tests that simulated re-entry. The agency said the four astronauts assigned to the mission will remain the same. The delay also moves the planned lunar landing to no earlier than 2029.",
+      "sources": [
+        "Agency Statement",
+        "Science Journal"
+      ]
+    },
+    {
+      "id": "na-11",
+      "published_at": "2026-12-08T22:40:00",
+      "headline": "Toronto transit workers approve contract, averting Friday walkout",
+      "facts": "Members of the union representing about 10,000 Toronto transit workers voted 64% in favor of a three-year contract on Tuesday night. The deal includes raises of 3.5% a year and limits on the use of contractors for maintenance work. A strike would have shut down the city’s subways, buses and streetcars, which carry about 1.6 million riders on a typical weekday.",
+      "sources": [
+        "Public Broadcaster",
+        "Metro Daily"
+      ]
+    },
+    {
+      "id": "na-12",
+      "event_id": "rail-strike",
+      "published_at": "2026-12-08T21:15:00",
+      "headline": "Rail unions and carriers reach tentative deal hours before strike",
+      "facts": "Two days after talks collapsed, the 12 largest rail unions and six freight carriers reached a tentative agreement about two hours before a midnight strike deadline. Labor Department mediators brought both sides back on Monday. The deal adds seven paid sick days, the main sticking point. Union members still must vote on it, and carriers said they would keep holding back hazardous cargo until the vote.",
+      "sources": [
+        "Wire Service A",
+        "Wire Service B"
+      ],
+      "earlier_updates": [
+        {
+          "at": "2026-12-07T10:00:00",
+          "text": "Twelve rail unions set a Dec. 9 strike date after contract talks collapsed over sick leave, raising the risk of the first national rail stoppage since 1992."
+        }
+      ]
+    },
+    {
+      "id": "na-13",
+      "published_at": "2026-12-08T19:30:00",
+      "headline": "Los Angeles approves $2.1 billion to bury 400 miles of its power lines",
+      "facts": "The Los Angeles City Council voted 13 to 2 on Tuesday to move about 400 miles of overhead power lines underground in neighborhoods at high risk of wildfire. The work will take 12 years and will be paid for through a monthly charge of about $4 on household electricity bills. Officials said downed lines caused three of the city’s ten most destructive fires since 2000.",
+      "sources": [
+        "Regional Daily"
+      ],
+      "test_note": "长标题（恰好 70 字符硬上限，故意）"
+    },
+    {
+      "id": "na-00",
+      "event_id": "rail-strike",
+      "published_at": "2026-12-07T10:00:00",
+      "headline": "Rail unions set Dec. 9 strike date after contract talks collapse",
+      "facts": "Twelve unions representing about 115,000 freight rail workers said they would strike on Dec. 9 after talks with carriers broke down over paid sick leave. A national rail strike would be the first since 1992. Carriers move about 40% of U.S. long-distance freight, including grain, chemicals and auto parts. The White House urged both sides to return to talks.",
+      "sources": [
+        "Wire Service A"
+      ]
+    }
+  ]
+}

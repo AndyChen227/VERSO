@@ -1,0 +1,67 @@
+{
+  "title": "样本 03 · 平淡日（Europe）",
+  "edition": "Europe",
+  "now": "2026-12-13T10:00:00",
+  "fictional": true,
+  "covers": "覆盖：24 小时内仅 3 条（周日上午，1 条今天 + 2 条 Yesterday）→ 按规格书向前补足到 5 条，出现第二个日期分隔 `Dec 11`；第 6 条不应出现；列表在 ■ 处安静结束。",
+  "items": [
+    {
+      "id": "eu-01",
+      "published_at": "2026-12-13T08:20:00",
+      "headline": "Swiss voters back plan to extend rail tunnel under the Alps",
+      "facts": "Swiss voters approved a 4.6 billion franc expansion of the Lötschberg rail tunnel in a national referendum on Sunday, with 58% voting in favor according to early projections. The project will add a second track to a 14-kilometer section that is currently single-track, allowing twice as many trains between Bern and Milan. Construction is expected to start in 2028 and take nine years.",
+      "sources": [
+        "Public Broadcaster"
+      ]
+    },
+    {
+      "id": "eu-02",
+      "published_at": "2026-12-12T21:40:00",
+      "headline": "Portugal’s parliament approves 2027 budget with a small surplus",
+      "facts": "Portugal’s parliament passed next year’s budget on Saturday, with the main opposition party abstaining. The government forecasts a surplus of 0.3% of national output, the fourth in a row, and debt falling below 90% of output for the first time since 2009. The budget lowers income tax for people under 35 and raises the minimum pension by 3.2% from January.",
+      "sources": [
+        "Parliament Record",
+        "Wire Service A"
+      ]
+    },
+    {
+      "id": "eu-03",
+      "published_at": "2026-12-12T14:10:00",
+      "headline": "Norway sets record for electric cars at 97% of November sales",
+      "facts": "Electric cars made up 97% of new passenger cars sold in Norway in November, a record, the road traffic information council said on Saturday. Only 214 new petrol or diesel cars were registered in the month. Norway aims to sell only zero-emission new cars from 2025 and has nearly reached that goal through tax exemptions that will be phased out gradually from next year.",
+      "sources": [
+        "Industry Data"
+      ]
+    },
+    {
+      "id": "eu-04",
+      "published_at": "2026-12-11T18:00:00",
+      "headline": "ECB keeps rates unchanged and signals no cut before spring",
+      "facts": "The European Central Bank kept its deposit rate at 2% on Thursday, the fifth meeting in a row without a change. The bank said inflation in the euro area, at 2.1% in November, was close to its target and that growth of about 1.2% next year did not call for lower rates. Its president said a cut before the spring was unlikely.",
+      "sources": [
+        "Central Bank Statement",
+        "Business Daily"
+      ]
+    },
+    {
+      "id": "eu-05",
+      "published_at": "2026-12-11T09:30:00",
+      "headline": "Poland opens its first offshore wind farm in the Baltic Sea",
+      "facts": "Poland’s first offshore wind farm began supplying electricity on Thursday from 76 turbines about 23 kilometers off the coast near Łeba. At full output, the 1.1 gigawatt farm can supply about 1.5 million homes. Poland generates about 55% of its power from coal and plans to build 18 gigawatts of offshore wind by 2040 to cut its emissions and its reliance on imported gas.",
+      "sources": [
+        "Company Statement",
+        "Wire Service B"
+      ]
+    },
+    {
+      "id": "eu-06",
+      "published_at": "2026-12-10T16:00:00",
+      "headline": "Irish government agrees on cap for new short-term rental listings",
+      "test_note": "第 6 条，不应显示（补足只补到 5 条）",
+      "facts": "Ireland’s government agreed on Wednesday to cap the number of new short-term rental listings in Dublin and Cork at 2,000 a year from June, as part of efforts to return homes to the long-term rental market. Property owners will need to register with a national authority, and platforms will be fined for listing unregistered homes. Rents in Dublin rose 6% this year.",
+      "sources": [
+        "Government Statement"
+      ]
+    }
+  ]
+}

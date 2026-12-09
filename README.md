@@ -16,7 +16,7 @@
 | [`docs/decisions/`](docs/decisions/) | 决策日志：按时间记录每项关键决定、理由与被否方案 |
 | [`docs/reviews/`](docs/reviews/) | 评审记录：Gemini 审阅意见、Andy爸爸 Review 结论 |
 | [`docs/content/`](docs/content/) | 内容规则：消息生成规则、简报体文风规范（当前冻结） |
-| [`docs/samples/`](docs/samples/) | 真实内容样本：用于高保真稿与排版压力测试 |
+| [`docs/samples/`](docs/samples/) | 英文内容样本（虚构）：用于高保真稿与排版压力测试，`SAMPLES.md` 为排好的阅读版 |
 | [`design/`](design/) | 高保真样稿、可交互原型、Design Tokens |
 | [`app/`](app/) | iOS 工程（尚未开始） |
 
@@ -28,7 +28,7 @@
 
 ## 给 Gemini 的直读链接
 
-- **一个链接读全部（推荐）**：https://raw.githubusercontent.com/AndyChen227/VERSO/main/REVIEW-BUNDLE.md  合并了当前规格书、决策日志、最新评审记录，每次更新文档后由 `tools/build-review-bundle.sh` 重新生成。
+- **一个链接读全部（推荐）**：https://raw.githubusercontent.com/AndyChen227/VERSO/main/REVIEW-BUNDLE.md  合并了当前规格书、决策日志、最新评审记录和内容样本，每次更新文档后由 `tools/build-review-bundle.sh` 重新生成。
 
 - 规格书（当前 v1.2 定稿）：https://raw.githubusercontent.com/AndyChen227/VERSO/main/docs/specs/interaction-visual-spec-v1.2.md
 - 最新评审记录：https://raw.githubusercontent.com/AndyChen227/VERSO/main/docs/reviews/2026-12-09-spec-v1.0-gemini.md

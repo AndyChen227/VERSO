@@ -1,0 +1,269 @@
+{
+  "title": "样本 02 · 大事扎堆日（Global）",
+  "edition": "Global",
+  "now": "2026-12-09T18:30:00",
+  "fictional": true,
+  "covers": "覆盖：20+ 条（窗口内 23 条）、同一事件首报 + 两次续报（各带 Earlier updates，原卡与中间续报都显示 Follow-up）、轻微勘误原地改、短标题（40 字符）与 70 字符长标题混排、跨日 Yesterday、窗口外条目被排除。",
+  "items": [
+    {
+      "id": "gl-01",
+      "published_at": "2026-12-09T18:10:00",
+      "headline": "EU leaders agree on €90 billion joint defense fund",
+      "facts": "Leaders of the 27 European Union countries agreed early on Wednesday evening to borrow €90 billion jointly to buy air defense systems, ammunition and drones over four years. Hungary and Slovakia abstained but did not block the deal. The money will be raised through bonds backed by the EU budget, the second time the bloc has borrowed together at this scale after the pandemic recovery fund.",
+      "context": "Joint borrowing has been resisted for years by the Netherlands and Austria, which dropped their objections in October after the fund was limited to purchases from European producers.",
+      "sources": [
+        "Council Statement",
+        "Wire Service A"
+      ]
+    },
+    {
+      "id": "gl-02",
+      "published_at": "2026-12-09T17:45:00",
+      "headline": "Oil falls 4% after OPEC+ agrees to raise output in February",
+      "facts": "Brent crude fell 4% to $61.80 a barrel on Wednesday after the OPEC+ group of oil producers agreed to add 400,000 barrels a day to supply from February. Saudi Arabia and the United Arab Emirates will provide most of the increase. Analysts said the decision signals that the group is prioritizing market share over prices, which have fallen about 15% since September.",
+      "sources": [
+        "Wire Service A",
+        "Energy Journal"
+      ]
+    },
+    {
+      "id": "gl-03",
+      "published_at": "2026-12-09T17:20:00",
+      "headline": "Brazil’s Senate approves tax overhaul exempting low earners",
+      "facts": "Brazil’s Senate voted 61 to 12 on Wednesday to exempt workers earning up to 5,000 reais a month from income tax, about two thirds of the formal workforce. The lost revenue, estimated at 26 billion reais a year, will be offset by a minimum tax of 10% on people earning more than 600,000 reais a year. The changes take effect in January.",
+      "sources": [
+        "Senate Record",
+        "Business Daily"
+      ]
+    },
+    {
+      "id": "gl-04",
+      "event_id": "jp-quake",
+      "published_at": "2026-12-09T16:05:00",
+      "headline": "Japan raises quake death toll to 14 as bullet trains resume",
+      "facts": "The death toll from Wednesday’s magnitude 7.1 earthquake off northeastern Japan rose to 14, the government said, after rescuers recovered bodies from two collapsed houses in Iwate prefecture. Bullet train service between Tokyo and Aomori resumed at reduced speed. About 9,000 people remain in evacuation centers, and 31,000 homes are still without water. Officials said 11 people are still missing.",
+      "sources": [
+        "Government Statement",
+        "Public Broadcaster"
+      ],
+      "earlier_updates": [
+        {
+          "at": "2026-12-09T09:15:00",
+          "text": "Japan lifted all tsunami warnings after waves of up to 1.3 meters reached the Iwate coast. The government confirmed six deaths and said the Onagawa nuclear plant showed no abnormalities."
+        },
+        {
+          "at": "2026-12-09T03:40:00",
+          "text": "A magnitude 7.1 earthquake struck off northeastern Japan at 12:20 local time. A tsunami warning was issued for Iwate and Miyagi, and bullet trains north of Tokyo were halted."
+        }
+      ]
+    },
+    {
+      "id": "gl-05",
+      "published_at": "2026-12-09T15:50:00",
+      "headline": "UN climate talks run into overtime over wording on coal phase-out",
+      "facts": "Negotiators at the UN climate conference in Belém failed to agree on a final text by Wednesday’s scheduled close, with talks expected to continue through Thursday. A group of 80 countries wants the agreement to set a date for ending new coal power plants. India, Indonesia and several Gulf states have rejected any fixed date, and the current draft refers only to a transition “in line with national circumstances.”",
+      "sources": [
+        "Wire Service B",
+        "Climate Journal"
+      ]
+    },
+    {
+      "id": "gl-06",
+      "published_at": "2026-12-09T15:30:00",
+      "headline": "Taiwan’s central bank holds rates steady",
+      "test_note": "短标题（40 字符，低于 45 软下限，故意）",
+      "facts": "Taiwan’s central bank kept its benchmark rate at 2% on Wednesday, the sixth consecutive meeting without a change. The bank raised its growth forecast for next year to 3.4%, citing strong exports of servers and chips, and said inflation of about 1.8% left no reason to cut. It also extended limits on mortgage lending for second homes for another six months.",
+      "sources": [
+        "Central Bank Statement"
+      ]
+    },
+    {
+      "id": "gl-07",
+      "published_at": "2026-12-09T14:55:00",
+      "headline": "India passes law capping airfares on its busiest domestic routes",
+      "facts": "India’s parliament approved a bill on Wednesday allowing the aviation ministry to cap ticket prices on the 30 busiest domestic routes during festivals and emergencies. Airlines would have to keep at least half of seats on those routes below the cap. Carriers said the rule would reduce flights at peak times. Fares between Delhi and Mumbai tripled during October’s Diwali season.",
+      "sources": [
+        "Parliament Record",
+        "Business Daily"
+      ]
+    },
+    {
+      "id": "gl-08",
+      "published_at": "2026-12-09T14:20:00",
+      "headline": "Kenya and Ethiopia sign deal to share power from new Nile dam",
+      "facts": "Kenya will buy up to 400 megawatts of electricity from Ethiopia’s Grand Renaissance Dam for 25 years under an agreement signed in Addis Ababa on Wednesday. Power will flow over a high-voltage line that opened in 2022 and is currently used at about half its capacity. Kenya said the deal would let it close two diesel plants and cut its electricity costs by about 8%.",
+      "sources": [
+        "Government Statement",
+        "Wire Service A"
+      ]
+    },
+    {
+      "id": "gl-09",
+      "published_at": "2026-12-09T13:40:00",
+      "headline": "Global chip sales rise 18% in November, led by AI servers",
+      "facts": "Worldwide semiconductor sales reached $68 billion in November, 18% more than a year earlier, according to an industry association. Sales of memory chips used in AI data centers grew 41%, while chips for phones and personal computers rose 3%. The association raised its forecast for the full year to $760 billion and said demand from carmakers remained weak for a second year.",
+      "sources": [
+        "Industry Group",
+        "Business Daily"
+      ]
+    },
+    {
+      "id": "gl-10",
+      "published_at": "2026-12-09T13:05:00",
+      "headline": "Spain’s government survives confidence vote by four seats",
+      "facts": "Spain’s minority government won a confidence vote 178 to 172 on Wednesday, with the support of Basque and Catalan regional parties. The prime minister called the vote after parliament rejected next year’s budget in November. The government will now extend this year’s budget into 2027. Opposition parties said they would file a censure motion in the spring if the budget is not passed by then.",
+      "sources": [
+        "Wire Service B",
+        "Policy Journal"
+      ]
+    },
+    {
+      "id": "gl-11",
+      "published_at": "2026-12-09T12:30:00",
+      "headline": "South Korea’s exports grow for a 14th straight month",
+      "facts": "South Korea’s exports rose 9.6% in November from a year earlier to $63 billion, the trade ministry said, driven by semiconductors and ships. Chip exports alone grew 32%. Exports to the United States fell 4% as a 15% tariff on cars took effect, while shipments to Southeast Asia rose 12%. The trade surplus was $8.1 billion, the largest for November on record.",
+      "sources": [
+        "Trade Ministry Data"
+      ]
+    },
+    {
+      "id": "gl-12",
+      "published_at": "2026-12-09T11:50:00",
+      "headline": "Australia bans single-use plastic cutlery and bags from July",
+      "facts": "Australia will ban single-use plastic cutlery, plates, straws and lightweight shopping bags nationwide from July 1, the environment minister said on Wednesday. Most states already have partial bans, but rules differ and enforcement is uneven. Businesses that break the rules will face fines of up to A$50,000. Hospitals and care homes will be exempt from the ban on straws. Shops have until July to use up existing stock.",
+      "sources": [
+        "Government Statement"
+      ]
+    },
+    {
+      "id": "gl-13",
+      "published_at": "2026-12-09T11:10:00",
+      "headline": "Argentina’s monthly inflation slows to 1.9%, lowest in six years",
+      "correction": true,
+      "correction_note": "This story was corrected to fix the monthly inflation figure, which was 1.9%, not 2.1%.",
+      "facts": "Consumer prices in Argentina rose 1.9% in November from October, the statistics agency said on Wednesday, the slowest monthly pace since 2020. Annual inflation fell to 27%, from 211% two years ago. Food prices rose 1.2%, while regulated prices for electricity and gas rose 4.5% as subsidies were reduced. The central bank kept its key rate unchanged at 29%. The figure was below the 2.2% forecast by economists.",
+      "sources": [
+        "Statistics Agency",
+        "Wire Service A"
+      ]
+    },
+    {
+      "id": "gl-14",
+      "published_at": "2026-12-09T10:20:00",
+      "headline": "Chile opens the world’s largest lithium refinery in Antofagasta",
+      "facts": "Chile’s state copper company and a South Korean battery maker opened a lithium refinery in the northern city of Antofagasta on Wednesday that can produce 120,000 tons of lithium carbonate a year, the largest such plant in operation. The $3.2 billion project gives Chile control of more of the processing that is now done mostly in China. Full production is expected by 2028.",
+      "sources": [
+        "Company Statement",
+        "Business Daily"
+      ]
+    },
+    {
+      "id": "gl-15",
+      "event_id": "jp-quake",
+      "published_at": "2026-12-09T09:15:00",
+      "headline": "Japan lifts tsunami warnings after quake off northeastern coast",
+      "facts": "Japan lifted all tsunami warnings on Wednesday morning after waves of up to 1.3 meters reached the coast of Iwate prefecture. The government said six people had died and 87 were injured, most of them by falling objects. The Onagawa nuclear plant showed no abnormalities. Bullet trains north of Tokyo remain suspended while engineers inspect tracks and bridges. Around 40,000 people spent the night in evacuation centers.",
+      "sources": [
+        "Government Statement",
+        "Public Broadcaster"
+      ],
+      "earlier_updates": [
+        {
+          "at": "2026-12-09T03:40:00",
+          "text": "A magnitude 7.1 earthquake struck off northeastern Japan at 12:20 local time. A tsunami warning was issued for Iwate and Miyagi, and bullet trains north of Tokyo were halted."
+        }
+      ]
+    },
+    {
+      "id": "gl-16",
+      "published_at": "2026-12-09T08:00:00",
+      "headline": "China’s factory prices fall for a 27th month as demand stays weak",
+      "facts": "Prices charged by Chinese factories fell 2.3% in November from a year earlier, the statistics bureau said, the 27th consecutive monthly decline. Consumer prices rose 0.2%. Economists said intense competition in cars, solar panels and steel continued to push prices down despite government calls to end price wars. The figures increase pressure on Beijing to announce more stimulus at its economic planning meeting next week.",
+      "sources": [
+        "Statistics Bureau",
+        "Wire Service A"
+      ]
+    },
+    {
+      "id": "gl-17",
+      "published_at": "2026-12-09T06:30:00",
+      "headline": "Nigeria’s naira steadies after central bank sells $2 billion",
+      "facts": "Nigeria’s currency rose 3% against the dollar on Wednesday after the central bank sold $2 billion to banks in a special auction, its largest intervention this year. The naira had lost 11% since October as oil output fell and foreign investors withdrew. The bank said its reserves of $38 billion were sufficient and that it would hold further auctions if needed.",
+      "sources": [
+        "Central Bank Statement",
+        "Business Daily"
+      ]
+    },
+    {
+      "id": "gl-18",
+      "event_id": "jp-quake",
+      "published_at": "2026-12-09T03:40:00",
+      "headline": "Magnitude 7.1 earthquake strikes off northeastern Japan",
+      "facts": "A magnitude 7.1 earthquake struck off the coast of northeastern Japan at 12:20 local time on Wednesday, the Japan Meteorological Agency said. A tsunami warning was issued for Iwate and Miyagi prefectures, with waves of up to three meters expected. Bullet train service north of Tokyo was halted. There were no immediate reports of deaths or serious damage. The agency warned of strong aftershocks for a week.",
+      "sources": [
+        "Meteorological Agency",
+        "Public Broadcaster"
+      ]
+    },
+    {
+      "id": "gl-19",
+      "published_at": "2026-12-09T01:30:00",
+      "headline": "Philippines evacuates 200,000 as typhoon nears Luzon",
+      "facts": "Authorities in the Philippines moved more than 200,000 people to evacuation centers on Wednesday as a typhoon with winds of 185 kilometers an hour approached the northern island of Luzon. The storm is expected to make landfall early Thursday. Schools and government offices in 14 provinces were closed, and 120 domestic flights were canceled. It is the 21st storm to hit the country this year.",
+      "sources": [
+        "Disaster Agency",
+        "Wire Service B"
+      ]
+    },
+    {
+      "id": "gl-20",
+      "published_at": "2026-12-09T00:20:00",
+      "headline": "New Zealand will raise the pension age to 67 by 2040",
+      "facts": "New Zealand will gradually raise the age at which people can receive the state pension from 65 to 67, starting in 2032 and finishing in 2040, the finance minister said. The change will save about NZ$2.5 billion a year once complete. People born before 1967 will not be affected. The pension, paid to everyone regardless of income, costs about 5% of national output.",
+      "sources": [
+        "Government Statement"
+      ]
+    },
+    {
+      "id": "gl-21",
+      "published_at": "2026-12-08T22:45:00",
+      "headline": "U.S. Supreme Court agrees to hear challenge to emergency tariff powers",
+      "facts": "The U.S. Supreme Court said on Tuesday it would decide whether a 1977 emergency powers law allows the president to impose tariffs without a vote in Congress. Lower courts have split on the question. Arguments will be heard in March, with a decision expected by the end of June. Tariffs imposed under the law currently cover about $900 billion of annual imports.",
+      "sources": [
+        "Court Order",
+        "Wire Service A"
+      ],
+      "test_note": "长标题（恰好 70 字符硬上限，故意）"
+    },
+    {
+      "id": "gl-22",
+      "published_at": "2026-12-08T21:00:00",
+      "headline": "Mexico City water reserves fall to their lowest level on record",
+      "facts": "The reservoirs that supply about a quarter of Mexico City’s water fell to 27% of capacity on Tuesday, the lowest level since records began in 1994, the national water agency said. The agency will reduce pressure in 300 neighborhoods at night from next week. Rainfall in the region this year was 40% below average, the third dry year in a row.",
+      "sources": [
+        "Water Agency",
+        "Metro Daily"
+      ]
+    },
+    {
+      "id": "gl-23",
+      "published_at": "2026-12-08T19:20:00",
+      "headline": "Germany approves €100 billion plan to renew its rail network",
+      "facts": "Germany’s parliament approved a plan on Tuesday to spend €100 billion over ten years repairing tracks, bridges and signals, funded by borrowing exempt from the country’s debt limit. The state railway says a third of its network is in poor condition, and only 62% of long-distance trains ran on time this year. Major lines will close for months at a time during repairs.",
+      "sources": [
+        "Parliament Record",
+        "Wire Service B"
+      ]
+    },
+    {
+      "id": "gl-24",
+      "published_at": "2026-12-08T17:30:00",
+      "headline": "Thailand’s parliament votes to legalize same-sex adoption",
+      "test_note": "24 小时窗口外（Dec 8 17:30 早于 18:30），首页不应出现",
+      "facts": "Thailand’s parliament voted 389 to 12 on Tuesday to allow same-sex married couples to adopt children, extending a marriage equality law that took effect in January 2025. The bill also lets either spouse take parental leave. It needs approval from the Senate, expected early next year. Advocacy groups said about 2,000 same-sex couples have married since the law changed.",
+      "sources": [
+        "Parliament Record"
+      ]
+    }
+  ]
+}

@@ -92,3 +92,8 @@
 - Andy爸爸 确认：原卡标签 `Follow-up`；第一版只做 iPhone 竖屏；版别切换用系统原生下拉菜单；品牌名定为 `VERSO`。
 - 规格书全文品牌名替换为 `VERSO`（眉标、设置页页脚 `VERSO · Version 1.0 · Privacy Policy`、VoiceOver 文本），状态改为已确认定稿：[v1.2](../specs/interaction-visual-spec-v1.2.md)。
 - 下一步：撰写英文样本，交 Gemini 破坏性检查。
+
+### D-15 英文内容样本 v1（生效，待 Gemini 破坏性检查）
+- 按规格书 v1.2 第 13 节写三份英文样本：普通日（North America）、大事扎堆日 23 条（Global）、平淡日 3 条补足到 5 条（Europe），覆盖续报 + `Earlier updates`、两级勘误、长短标题混排、`Yesterday` 与 `Dec 11` 分隔。见 [docs/samples/](../samples/README.md)。
+- 样本全部虚构，信源用占位名，不挂真实媒体名（仓库公开）。
+- 新增 `tools/check_samples.py` 校验长度并生成 `SAMPLES.md`；`REVIEW-BUNDLE.md` 起包含样本。
