@@ -20,7 +20,7 @@
 ## 其他目录
 
 - `docs/content/`：消息生成规则与简报体文风规范，当前冻结。
-- `docs/samples/`：真实英文样本，规格书签字后开始撰写。
+- `docs/samples/`：英文内容样本 v1（虚构），三份 JSON + 自动生成的 `SAMPLES.md`，待 Gemini 破坏性检查。
 - `design/`：高保真样稿、可交互原型、Design Tokens。
 - `app/`：iOS 工程，尚未开始。
 
