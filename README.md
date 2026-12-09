@@ -30,7 +30,7 @@
 
 - **一个链接读全部（推荐）**：https://raw.githubusercontent.com/AndyChen227/VERSO/main/REVIEW-BUNDLE.md  合并了当前规格书、决策日志、最新评审记录和内容样本，每次更新文档后由 `tools/build-review-bundle.sh` 重新生成。
 
-- 规格书（当前 v1.2 定稿）：https://raw.githubusercontent.com/AndyChen227/VERSO/main/docs/specs/interaction-visual-spec-v1.2.md
+- 规格书（当前 v1.3，待确认）：https://raw.githubusercontent.com/AndyChen227/VERSO/main/docs/specs/interaction-visual-spec-v1.3.md
 - 最新评审记录：https://raw.githubusercontent.com/AndyChen227/VERSO/main/docs/reviews/2026-12-09-spec-v1.0-gemini.md
 - 决策日志：https://raw.githubusercontent.com/AndyChen227/VERSO/main/docs/decisions/decision-log.md
 

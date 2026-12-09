@@ -28,7 +28,7 @@ def divider(dt, now):
 
 errors = 0
 out = ["# VERSO 样本合集（自动生成，勿直接编辑）", "",
-       "> **FICTIONAL SAMPLE CONTENT — NOT REAL NEWS.** 以下全部为虚构的排版测试样本，事件、数字与引述均为编造，仅用于验证规格书 v1.2 的排版与交互。", "",
+       "> **FICTIONAL SAMPLE CONTENT — NOT REAL NEWS.** 以下全部为虚构的排版测试样本，事件、数字与引述均为编造，仅用于验证规格书 v1.3 的排版与交互。", "",
        "源文件：`docs/samples/*.json`；校验脚本：`tools/check_samples.py`。长度单位：标题按字符，正文按英文词。", ""]
 for path in sorted(glob.glob(os.path.join(ROOT, "docs/samples/*.json"))):
     data = json.load(open(path))
@@ -36,7 +36,9 @@ for path in sorted(glob.glob(os.path.join(ROOT, "docs/samples/*.json"))):
     items = sorted(data["items"], key=lambda x: x["published_at"], reverse=True)
     window_start = now - timedelta(hours=24)
     in_window = [i for i in items if datetime.fromisoformat(i["published_at"]) > window_start]
-    shown = in_window if len(in_window) >= 5 else items[:max(5, len(in_window))]
+    # 规格书 v1.3 §2：不足 5 条时向前补足，但最多回溯 72 小时；72 小时内一条都没有时只显示最近 1 条
+    lookback = [i for i in items if datetime.fromisoformat(i["published_at"]) > now - timedelta(hours=72)]
+    shown = in_window if len(in_window) >= 5 else (lookback[:5] if lookback else items[:1])
     later_event = {}
     for i in items:
         if i.get("event_id"):
@@ -58,9 +60,9 @@ for path in sorted(glob.glob(os.path.join(ROOT, "docs/samples/*.json"))):
         for kind, text in [("headline", it["headline"]), ("facts", it["facts"])] + ([("context", it["context"])] if it.get("context") else []):
             n, st = measure(kind, text); checks.append(f"{kind} {n} {st}")
             if st == "ERROR": errors += 1; print(f"ERROR {os.path.basename(path)} {it['id']} {kind} {n}")
-            elif st == "warn" and kind == "headline" and it.get("test_note"): checks[-1] += "（故意）"
+            elif st == "warn" and it.get("test_note"): checks[-1] += "（故意）"
             elif st == "warn": print(f"warn  {os.path.basename(path)} {it['id']} {kind} {n}")
-        out += [f"### {it['headline']}", "", f"`{meta}`", "", it["facts"], ""]
+        out += [f"### `{it['id']}` {it['headline']}", "", f"`{meta}`", "", it["facts"], ""]
         if it.get("context"): out += [f"*{it['context']}*", ""]
         if it.get("correction_note"): out += [it["correction_note"], ""]
         out += [f"<sub>{' · '.join(it['sources'])}</sub>", ""]

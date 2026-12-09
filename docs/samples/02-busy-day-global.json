@@ -3,7 +3,7 @@
   "edition": "Global",
   "now": "2026-12-09T18:30:00",
   "fictional": true,
-  "covers": "覆盖：20+ 条（窗口内 23 条）、同一事件首报 + 两次续报（各带 Earlier updates，原卡与中间续报都显示 Follow-up）、轻微勘误原地改、短标题（40 字符）与 70 字符长标题混排、跨日 Yesterday、窗口外条目被排除。",
+  "covers": "覆盖：20+ 条（窗口内 25 条）；同一事件首报 + 四次续报（中间续报同时带 Follow-up 与 Earlier updates）；一张满载长卡（gl-04）；轻微勘误原地改；40 字符短标题与 70 字符长标题混排；长短占位信源混排；跨日 Yesterday；窗口外条目被排除。",
   "items": [
     {
       "id": "gl-01",
@@ -29,7 +29,7 @@
     {
       "id": "gl-03",
       "published_at": "2026-12-09T17:20:00",
-      "headline": "Brazil’s Senate approves tax overhaul exempting low earners",
+      "headline": "Brazil’s Senate exempts workers under 5,000 reais from income tax",
       "facts": "Brazil’s Senate voted 61 to 12 on Wednesday to exempt workers earning up to 5,000 reais a month from income tax, about two thirds of the formal workforce. The lost revenue, estimated at 26 billion reais a year, will be offset by a minimum tax of 10% on people earning more than 600,000 reais a year. The changes take effect in January.",
       "sources": [
         "Senate Record",
@@ -40,22 +40,32 @@
       "id": "gl-04",
       "event_id": "jp-quake",
       "published_at": "2026-12-09T16:05:00",
-      "headline": "Japan raises quake death toll to 14 as bullet trains resume",
-      "facts": "The death toll from Wednesday’s magnitude 7.1 earthquake off northeastern Japan rose to 14, the government said, after rescuers recovered bodies from two collapsed houses in Iwate prefecture. Bullet train service between Tokyo and Aomori resumed at reduced speed. About 9,000 people remain in evacuation centers, and 31,000 homes are still without water. Officials said 11 people are still missing.",
+      "headline": "Japan raises quake death toll to 14 as bullet trains resume service",
+      "facts": "After a magnitude 7.1 earthquake and tsunami hit northeastern Japan on Wednesday and halted bullet trains north of Tokyo, the government raised the death toll to 14 and said service had resumed at reduced speed. Rescuers recovered three more bodies from collapsed houses in Iwate prefecture, and officials said 11 people are still missing. About 9,000 people remain in evacuation centers and 31,000 homes are without water, down from 48,000 at midday. Engineers found cracks in two highway bridges near Kamaishi, which will stay closed for at least a week. The meteorological agency warned of strong aftershocks for several days and urged residents not to return to damaged homes. Schools across Iwate will stay closed until Monday.",
       "sources": [
         "Government Statement",
         "Public Broadcaster"
       ],
       "earlier_updates": [
         {
+          "at": "2026-12-09T12:40:00",
+          "text": "The government raised the death toll to 11 after rescuers found five bodies in two collapsed wooden houses in Iwate. About 12,000 people were in evacuation centers, and 48,000 homes were without running water."
+        },
+        {
           "at": "2026-12-09T09:15:00",
-          "text": "Japan lifted all tsunami warnings after waves of up to 1.3 meters reached the Iwate coast. The government confirmed six deaths and said the Onagawa nuclear plant showed no abnormalities."
+          "text": "Japan lifted all tsunami warnings for Iwate and Miyagi after the sea level returned to normal. The death toll rose to six, most of the 87 injured were hurt by falling objects, and the Onagawa nuclear plant reported no abnormalities after inspections of its cooling systems and spent fuel pools."
+        },
+        {
+          "at": "2026-12-09T06:10:00",
+          "text": "Tsunami waves of up to 1.3 meters reached the Iwate coast about 40 minutes after the quake, flooding low-lying streets in three fishing towns. The government confirmed the first two deaths, both in the city of Kamaishi, and said 23 people had been injured."
         },
         {
           "at": "2026-12-09T03:40:00",
-          "text": "A magnitude 7.1 earthquake struck off northeastern Japan at 12:20 local time. A tsunami warning was issued for Iwate and Miyagi, and bullet trains north of Tokyo were halted."
+          "text": "A magnitude 7.1 earthquake struck off northeastern Japan at 12:20 local time. A tsunami warning was issued for Iwate and Miyagi prefectures, and bullet trains north of Tokyo were halted while tracks were inspected."
         }
-      ]
+      ],
+      "context": "The quake was the strongest to hit the region since 2011, when a magnitude 9.0 earthquake and tsunami killed more than 18,000 people. Stricter building codes and higher seawalls built since then are widely credited with limiting damage along the coast this time.",
+      "test_note": "满载长卡：核心事实近 120 词 + 背景近 45 词 + 4 个时间线节点（其中两个 45–50 词），用于测试超一屏展开与视口上推"
     },
     {
       "id": "gl-05",
@@ -118,12 +128,38 @@
       ]
     },
     {
+      "id": "gl-25",
+      "event_id": "jp-quake",
+      "published_at": "2026-12-09T12:40:00",
+      "headline": "Japan raises quake death toll to 11 as rescue work continues",
+      "facts": "After Wednesday’s magnitude 7.1 earthquake off northeastern Japan, the government raised the death toll to 11 when rescuers found five bodies in two collapsed wooden houses in Iwate prefecture. About 12,000 people were in evacuation centers, and 48,000 homes were without running water. The defense ministry sent 3,000 troops to help with the search, and bullet trains north of Tokyo remained halted.",
+      "sources": [
+        "Government Statement",
+        "Wire A"
+      ],
+      "earlier_updates": [
+        {
+          "at": "2026-12-09T09:15:00",
+          "text": "Japan lifted all tsunami warnings for Iwate and Miyagi after the sea level returned to normal. The death toll rose to six, most of the 87 injured were hurt by falling objects, and the Onagawa nuclear plant reported no abnormalities after inspections of its cooling systems and spent fuel pools."
+        },
+        {
+          "at": "2026-12-09T06:10:00",
+          "text": "Tsunami waves of up to 1.3 meters reached the Iwate coast about 40 minutes after the quake, flooding low-lying streets in three fishing towns. The government confirmed the first two deaths, both in the city of Kamaishi, and said 23 people had been injured."
+        },
+        {
+          "at": "2026-12-09T03:40:00",
+          "text": "A magnitude 7.1 earthquake struck off northeastern Japan at 12:20 local time. A tsunami warning was issued for Iwate and Miyagi prefectures, and bullet trains north of Tokyo were halted while tracks were inspected."
+        }
+      ]
+    },
+    {
       "id": "gl-11",
       "published_at": "2026-12-09T12:30:00",
       "headline": "South Korea’s exports grow for a 14th straight month",
       "facts": "South Korea’s exports rose 9.6% in November from a year earlier to $63 billion, the trade ministry said, driven by semiconductors and ships. Chip exports alone grew 32%. Exports to the United States fell 4% as a 15% tariff on cars took effect, while shipments to Southeast Asia rose 12%. The trade surplus was $8.1 billion, the largest for November on record.",
       "sources": [
-        "Trade Ministry Data"
+        "Trade Ministry Data",
+        "Wire A"
       ]
     },
     {
@@ -132,7 +168,7 @@
       "headline": "Australia bans single-use plastic cutlery and bags from July",
       "facts": "Australia will ban single-use plastic cutlery, plates, straws and lightweight shopping bags nationwide from July 1, the environment minister said on Wednesday. Most states already have partial bans, but rules differ and enforcement is uneven. Businesses that break the rules will face fines of up to A$50,000. Hospitals and care homes will be exempt from the ban on straws. Shops have until July to use up existing stock.",
       "sources": [
-        "Government Statement"
+        "Wire A"
       ]
     },
     {
@@ -162,15 +198,19 @@
       "event_id": "jp-quake",
       "published_at": "2026-12-09T09:15:00",
       "headline": "Japan lifts tsunami warnings after quake off northeastern coast",
-      "facts": "Japan lifted all tsunami warnings on Wednesday morning after waves of up to 1.3 meters reached the coast of Iwate prefecture. The government said six people had died and 87 were injured, most of them by falling objects. The Onagawa nuclear plant showed no abnormalities. Bullet trains north of Tokyo remain suspended while engineers inspect tracks and bridges. Around 40,000 people spent the night in evacuation centers.",
+      "facts": "After Wednesday’s magnitude 7.1 earthquake sent tsunami waves onto the Iwate coast, Japan lifted all tsunami warnings in the morning as sea levels returned to normal. The government said six people had died and 87 were injured, most of them by falling objects. The Onagawa nuclear plant showed no abnormalities. Bullet trains north of Tokyo remain suspended while engineers inspect tracks and bridges. Around 40,000 people spent the night in evacuation centers.",
       "sources": [
         "Government Statement",
         "Public Broadcaster"
       ],
       "earlier_updates": [
         {
+          "at": "2026-12-09T06:10:00",
+          "text": "Tsunami waves of up to 1.3 meters reached the Iwate coast about 40 minutes after the quake, flooding low-lying streets in three fishing towns. The government confirmed the first two deaths, both in the city of Kamaishi, and said 23 people had been injured."
+        },
+        {
           "at": "2026-12-09T03:40:00",
-          "text": "A magnitude 7.1 earthquake struck off northeastern Japan at 12:20 local time. A tsunami warning was issued for Iwate and Miyagi, and bullet trains north of Tokyo were halted."
+          "text": "A magnitude 7.1 earthquake struck off northeastern Japan at 12:20 local time. A tsunami warning was issued for Iwate and Miyagi prefectures, and bullet trains north of Tokyo were halted while tracks were inspected."
         }
       ]
     },
@@ -192,6 +232,23 @@
       "sources": [
         "Central Bank Statement",
         "Business Daily"
+      ]
+    },
+    {
+      "id": "gl-26",
+      "event_id": "jp-quake",
+      "published_at": "2026-12-09T06:10:00",
+      "headline": "Japan confirms first quake deaths as tsunami floods coastal towns",
+      "facts": "Tsunami waves of up to 1.3 meters reached the coast of Iwate prefecture about 40 minutes after a magnitude 7.1 earthquake struck offshore on Wednesday, flooding low-lying streets in three fishing towns. The government confirmed two deaths in the city of Kamaishi and said 23 people had been injured. Tsunami warnings remain in place for Iwate and Miyagi, and bullet trains are still halted.",
+      "sources": [
+        "Government Statement",
+        "Public Broadcaster"
+      ],
+      "earlier_updates": [
+        {
+          "at": "2026-12-09T03:40:00",
+          "text": "A magnitude 7.1 earthquake struck off northeastern Japan at 12:20 local time. A tsunami warning was issued for Iwate and Miyagi prefectures, and bullet trains north of Tokyo were halted while tracks were inspected."
+        }
       ]
     },
     {

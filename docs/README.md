@@ -4,7 +4,8 @@
 
 | 文档 | 版本 | 状态 | 日期 |
 | --- | --- | --- | --- |
-| [交互视觉需求规格书](specs/interaction-visual-spec-v1.2.md) | v1.2 | **已确认定稿** | 2026-12-09 |
+| [交互视觉需求规格书](specs/interaction-visual-spec-v1.3.md) | v1.3 | 待 Andy爸爸 确认（v1.2 + 两条细则） | 2026-12-09 |
+| [交互视觉需求规格书](specs/interaction-visual-spec-v1.2.md) | v1.2 | 已确认定稿 | 2026-12-09 |
 | [交互视觉需求规格书](specs/interaction-visual-spec-v1.1.md) | v1.1 | 已被 v1.2 替代 | 2026-12-09 |
 | [交互视觉需求规格书](specs/interaction-visual-spec-v1.0.md) | v1.0 | 已被 v1.1 替代 | 2026-12-09 |
 
@@ -20,7 +21,7 @@
 ## 其他目录
 
 - `docs/content/`：消息生成规则与简报体文风规范，当前冻结。
-- `docs/samples/`：英文内容样本 v1（虚构），三份 JSON + 自动生成的 `SAMPLES.md`，待 Gemini 破坏性检查。
+- `docs/samples/`：英文内容样本 v2（虚构），三份 JSON + 自动生成的 `SAMPLES.md`，已按 Gemini 破坏性检查修订。
 - `design/`：高保真样稿、可交互原型、Design Tokens。
 - `app/`：iOS 工程，尚未开始。
 

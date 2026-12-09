@@ -3,7 +3,7 @@
   "edition": "Europe",
   "now": "2026-12-13T10:00:00",
   "fictional": true,
-  "covers": "覆盖：24 小时内仅 3 条（周日上午，1 条今天 + 2 条 Yesterday）→ 按规格书向前补足到 5 条，出现第二个日期分隔 `Dec 11`；第 6 条不应出现；列表在 ■ 处安静结束。",
+  "covers": "覆盖：24 小时内仅 3 条（周日上午，1 条今天 + 2 条 Yesterday）→ 在 72 小时回溯上限内补足到 5 条，出现第二个日期分隔 `Dec 11`；第 6 条不应出现；非数字类轻微勘误（名称写错，eu-01）；列表在 ■ 处安静结束。",
   "items": [
     {
       "id": "eu-01",
@@ -12,7 +12,9 @@
       "facts": "Swiss voters approved a 4.6 billion franc expansion of the Lötschberg rail tunnel in a national referendum on Sunday, with 58% voting in favor according to early projections. The project will add a second track to a 14-kilometer section that is currently single-track, allowing twice as many trains between Bern and Milan. Construction is expected to start in 2028 and take nine years.",
       "sources": [
         "Public Broadcaster"
-      ]
+      ],
+      "correction": true,
+      "correction_note": "This story was corrected to fix the name of the tunnel, which is the Lötschberg, not the Gotthard."
     },
     {
       "id": "eu-02",

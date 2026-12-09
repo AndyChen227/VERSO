@@ -1,12 +1,12 @@
 # VERSO 评审合集（自动生成，勿直接编辑）
 
-包含：当前规格书 `docs/specs/interaction-visual-spec-v1.2.md`、决策日志、最新评审记录 `docs/reviews/2026-12-09-spec-v1.0-gemini.md`、内容样本 `docs/samples/SAMPLES.md`。源文件见仓库 docs/ 目录。
+包含：当前规格书 `docs/specs/interaction-visual-spec-v1.3.md`、决策日志、最新评审记录 `docs/reviews/2026-12-09-spec-v1.0-gemini.md`、内容样本 `docs/samples/SAMPLES.md`。源文件见仓库 docs/ 目录。
 
 ---
 
-# VERSO · 交互视觉需求规格书 v1.2
+# VERSO · 交互视觉需求规格书 v1.3
 
-状态：**v1.2 已确认定稿**（Andy爸爸 2026-12-09 确认第 13 节全部待定项）· 起草：Claude · 评审：Gemini · 2026-12-09
+状态：**v1.3 待 Andy爸爸 确认**（在已定稿的 v1.2 上补两条细则，来自样本破坏性检查；其余内容与 v1.2 相同）· 起草：Claude · 评审：Gemini · 2026-12-09
 
 修订记录见文末。标注「候选」的数值仍需高保真与真机验证，验证后以 Design Tokens 形式发布。
 
@@ -70,7 +70,8 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 **24 小时内条目过少的兜底**
 
 - 不出现任何空状态文案。
-- 当 24 小时窗口内不足 5 条时，窗口自动向前延伸，直到首页至少有最近的 5 条。
+- 当 24 小时窗口内不足 5 条时，窗口自动向前延伸，直到首页有最近的 5 条，但最多回溯到 72 小时前。72 小时内仍不足 5 条时，只显示这些条目，以 `■` 结束，不为凑数去取更旧的新闻。72 小时覆盖一个周末（周五晚到周一早约 60 小时）。
+- 72 小时内一条都没有时（版别长期停更等极端情况），只显示最近的 1 条，上方照常显示日期分隔。
 - 向前延伸出来的条目，上方照常显示对应的日期分隔（`Yesterday` 或 `Dec 7`），让用户知道这是较早的内容。
 - 首次安装且离线、没有任何缓存时，见第 9 节。
 
@@ -143,6 +144,7 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 - 一条卡片只要之后发生过续报，就在元信息行静态加上 `Follow-up`，如 `10:05 · Follow-up`。
 - 这是对事实的描述，不是用户状态：所有用户看到的完全一样，也不会因用户点击而消失。
 - `Follow-up` 使用元信息同级的颜色，不使用点缀色，不可点击。
+- 一条续报条之后又有新的续报时，它同时是续报条和旧卡片：元信息行加 `Follow-up`，展开后底部仍保留自己的 `Earlier updates`，内容停留在它发布时的状态（只含它之前的节点），不随新续报补入新节点。工程实现须覆盖这一组合状态。
 - 英文文案采用 `Follow-up`（已确认）。不用 `Updated`：它在英文新闻中常指本文被改写，与勘误语义冲突。
 
 ## 5 勘误
@@ -369,7 +371,7 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 
 **后续步骤**
 
-1. Claude 撰写英文样本（`docs/samples/`），覆盖：普通条目、续报条 + Earlier updates、轻微勘误、重大反转勘误、70 字符长标题与短标题混排、平淡日（3–4 条）、大事扎堆日（20+ 条）、跨日 `Yesterday` 分隔。Gemini 做破坏性检查。
+1. 英文样本 v1 已完成并经 Gemini 破坏性检查，v2 按检查意见补齐（`docs/samples/`）。
 2. 用同一组样本出高保真首页样稿（浅色 + 深色），并做手风琴与版别切换的可交互原型，完成第 12 节验证。
 3. 验证后将候选值定稿为 Design Tokens，发布规格书下一版。
 
@@ -380,6 +382,7 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 | v1.0 | 2026-12-09 | 初稿 |
 | v1.1 | 2026-12-09 | 吸收 Gemini 第一轮评审：补齐第 13 节待确认项（版别切换形态、品牌名）；明确 Earlier updates 包含全部历史节点；续报条标题写作约束；视口规则改为以被点击行为锚点，覆盖 Earlier updates 展开；元信息折行规则；卡片按压反馈；设置图标对齐第一行；`■` 尺寸与对齐；设置页页脚含版本号与隐私政策链接 |
 | v1.2 | 2026-12-09 | Andy爸爸 确认第 13 节 4 项：`Follow-up`、只做 iPhone 竖屏、原生下拉菜单、品牌名 `VERSO`；全文品牌名替换为 `VERSO`；状态改为已确认定稿 |
+| v1.3 | 2026-12-09 | 吸收样本破坏性检查：第 2 节兜底补足最多回溯 72 小时，72 小时内为空时只显示最近 1 条；第 4 节明确中间续报条同时带 `Follow-up` 与自己的 `Earlier updates` |
 
 ---
 
@@ -483,6 +486,12 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 - 样本全部虚构，信源用占位名，不挂真实媒体名（仓库公开）。
 - 新增 `tools/check_samples.py` 校验长度并生成 `SAMPLES.md`；`REVIEW-BUNDLE.md` 起包含样本。
 
+### D-16 样本破坏性检查与规格书 v1.3（待 Andy爸爸 确认）
+- Gemini 检查样本 v1，意见与回应见 [docs/reviews/2026-12-09-samples-v1-gemini.md](../reviews/2026-12-09-samples-v1-gemini.md)。
+- 规格书补两条细则成为 [v1.3](../specs/interaction-visual-spec-v1.3.md)：兜底补足最多回溯 72 小时（72 小时内为空时只显示最近 1 条）；中间续报条同时带 `Follow-up` 与自己的 `Earlier updates`，时间线停在它发布时的状态。
+- 样本更新为 v2：满载长卡 gl-04、地震事件扩为首报 + 4 次续报、续报首句前情补强、非数字类轻微勘误、长短信源混排、`SAMPLES.md` 显示条目 id。
+- 待内容阶段采纳：英文标题以主体（国家、机构）开头，便于扫读定位（Gemini 建议）。
+
 ---
 
 # 评审记录：交互视觉需求规格书 v1.0 · Gemini · 2026-12-09
@@ -527,7 +536,7 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 
 # VERSO 样本合集（自动生成，勿直接编辑）
 
-> **FICTIONAL SAMPLE CONTENT — NOT REAL NEWS.** 以下全部为虚构的排版测试样本，事件、数字与引述均为编造，仅用于验证规格书 v1.2 的排版与交互。
+> **FICTIONAL SAMPLE CONTENT — NOT REAL NEWS.** 以下全部为虚构的排版测试样本，事件、数字与引述均为编造，仅用于验证规格书 v1.3 的排版与交互。
 
 源文件：`docs/samples/*.json`；校验脚本：`tools/check_samples.py`。长度单位：标题按字符，正文按英文词。
 
@@ -537,7 +546,7 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 
 覆盖：普通条目、跨日续报条 + Earlier updates（含已退场的首发）、带 Follow-up 的旧续报、轻微勘误（原地）、重大反转勘误（新条 + 原卡 Corrected）、45 与 70 字符标题混排、Yesterday 分隔。
 
-### Senate passes bill requiring app stores to verify users’ ages
+### `na-01` Senate passes bill requiring app stores to verify users’ ages
 
 `17:45`
 
@@ -549,11 +558,11 @@ The Senate voted 61 to 38 on Wednesday to require Apple and Google to confirm th
 
 <sub>校验：headline 61 ok；facts 73 ok；context 28 ok</sub>
 
-### Rail unions ratify four-year contract, ending strike threat
+### `na-02` Rail unions ratify four-year contract, ending strike threat
 
 `16:40`
 
-After reaching a tentative deal with freight carriers on Tuesday night, members of the 12 largest rail unions voted to ratify the contract on Wednesday, with 71% in favor. The agreement raises wages 22% over four years and guarantees seven paid sick days. Carriers had warned that a strike would halt about 40% of U.S. long-distance freight. Trains that were held back since Monday will resume full service by Friday.
+After reaching a tentative deal hours before a national strike set for Wednesday, members of the 12 largest rail unions voted to ratify the contract with freight carriers, with 71% in favor. The agreement raises wages 22% over four years and guarantees seven paid sick days. Carriers had warned that a strike would halt about 40% of U.S. long-distance freight. Trains that were held back since Monday will resume full service by Friday.
 
 <sub>Wire Service A · Business Daily</sub>
 
@@ -562,9 +571,9 @@ After reaching a tentative deal with freight carriers on Tuesday night, members 
 - `Dec 8, 21:15` Unions and the six largest freight carriers reached a tentative agreement two hours before the strike deadline, after the Labor Department brought both sides back to the table.
 - `Dec 7, 10:00` Twelve rail unions set a Dec. 9 strike date after contract talks collapsed over sick leave, raising the risk of the first national rail stoppage since 1992.
 
-<sub>校验：headline 59 ok；facts 70 ok；node 28 ok；node 27 ok</sub>
+<sub>校验：headline 59 ok；facts 73 ok；node 28 ok；node 27 ok</sub>
 
-### Blizzard shuts I-90 across three Midwest states
+### `na-03` Blizzard shuts I-90 across three Midwest states
 
 `15:20`
 
@@ -574,7 +583,7 @@ A storm that dropped up to 26 inches of snow closed Interstate 90 from eastern S
 
 <sub>校验：headline 47 ok；facts 65 ok</sub>
 
-### Canada has no plan to tax U.S. steel, contrary to earlier report
+### `na-04` Canada has no plan to tax U.S. steel, contrary to earlier report
 
 `14:10 · Correction`
 
@@ -584,7 +593,7 @@ Earlier reports that Canada would impose 25% tariffs on U.S. steel from January 
 
 <sub>校验：headline 64 ok；facts 65 ok</sub>
 
-### Mortgage rates fall to 5.9%, lowest since early 2023
+### `na-05` Mortgage rates fall to 5.9%, lowest since early 2023
 
 `13:05`
 
@@ -594,7 +603,7 @@ The average 30-year fixed mortgage rate fell to 5.9% this week from 6.1% a week 
 
 <sub>校验：headline 52 ok；facts 63 ok</sub>
 
-### FDA approves first once-a-year injection to prevent HIV infection
+### `na-06` FDA approves first once-a-year injection to prevent HIV infection
 
 `12:30`
 
@@ -606,7 +615,7 @@ The Food and Drug Administration approved a yearly injection that prevents HIV i
 
 <sub>校验：headline 65 ok；facts 66 ok；context 25 ok</sub>
 
-### House committee advances federal data privacy bill in 34–20 vote
+### `na-07` House committee advances federal data privacy bill in 34–20 vote
 
 `11:05 · Correction`
 
@@ -618,7 +627,7 @@ This story was corrected to fix the committee vote count, which was 34 to 20, no
 
 <sub>校验：headline 64 ok；facts 61 ok</sub>
 
-### Mexico’s central bank cuts its key rate to 6.25%
+### `na-08` Mexico’s central bank cuts its key rate to 6.25%
 
 `09:50`
 
@@ -628,7 +637,7 @@ Banco de México lowered its benchmark interest rate by a quarter point to 6.25%
 
 <sub>校验：headline 48 ok；facts 64 ok</sub>
 
-### Canada to impose 25% tariffs on U.S. steel from January
+### `na-09` Canada to impose 25% tariffs on U.S. steel from January
 
 `08:20 · Corrected`
 
@@ -638,7 +647,7 @@ Canada plans to impose a 25% tariff on steel imported from the United States sta
 
 <sub>校验：headline 55 ok；facts 67 ok</sub>
 
-### NASA delays crewed lunar flyby to 2027 after heat shield tests
+### `na-10` NASA delays crewed lunar flyby to 2027 after heat shield tests
 
 `07:15`
 
@@ -650,7 +659,7 @@ NASA pushed back its next crewed mission around the moon from September 2026 to 
 
 **—— YESTERDAY ——**
 
-### Toronto transit workers approve contract, averting Friday walkout
+### `na-11` Toronto transit workers approve contract, averting Friday walkout
 
 `22:40`
 
@@ -660,7 +669,7 @@ Members of the union representing about 10,000 Toronto transit workers voted 64%
 
 <sub>校验：headline 65 ok；facts 61 ok</sub>
 
-### Rail unions and carriers reach tentative deal hours before strike
+### `na-12` Rail unions and carriers reach tentative deal hours before strike
 
 `21:15 · Follow-up`
 
@@ -674,7 +683,7 @@ Two days after talks collapsed, the 12 largest rail unions and six freight carri
 
 <sub>校验：headline 65 ok；facts 66 ok；node 27 ok</sub>
 
-### Los Angeles approves $2.1 billion to bury 400 miles of its power lines
+### `na-13` Los Angeles approves $2.1 billion to bury 400 miles of its power lines
 
 `19:30`
 
@@ -692,11 +701,11 @@ The Los Angeles City Council voted 13 to 2 on Tuesday to move about 400 miles of
 
 ## 样本 02 · 大事扎堆日（Global）
 
-版别：`Global` · 设备当前时间：Wed Dec 09, 2026 18:30 · 首页显示 23 条（24 小时内 23 条）
+版别：`Global` · 设备当前时间：Wed Dec 09, 2026 18:30 · 首页显示 25 条（24 小时内 25 条）
 
-覆盖：20+ 条（窗口内 23 条）、同一事件首报 + 两次续报（各带 Earlier updates，原卡与中间续报都显示 Follow-up）、轻微勘误原地改、短标题（40 字符）与 70 字符长标题混排、跨日 Yesterday、窗口外条目被排除。
+覆盖：20+ 条（窗口内 25 条）；同一事件首报 + 四次续报（中间续报同时带 Follow-up 与 Earlier updates）；一张满载长卡（gl-04）；轻微勘误原地改；40 字符短标题与 70 字符长标题混排；长短占位信源混排；跨日 Yesterday；窗口外条目被排除。
 
-### EU leaders agree on €90 billion joint defense fund
+### `gl-01` EU leaders agree on €90 billion joint defense fund
 
 `18:10`
 
@@ -708,7 +717,7 @@ Leaders of the 27 European Union countries agreed early on Wednesday evening to 
 
 <sub>校验：headline 50 ok；facts 66 ok；context 28 ok</sub>
 
-### Oil falls 4% after OPEC+ agrees to raise output in February
+### `gl-02` Oil falls 4% after OPEC+ agrees to raise output in February
 
 `17:45`
 
@@ -718,7 +727,7 @@ Brent crude fell 4% to $61.80 a barrel on Wednesday after the OPEC+ group of oil
 
 <sub>校验：headline 59 ok；facts 62 ok</sub>
 
-### Brazil’s Senate approves tax overhaul exempting low earners
+### `gl-03` Brazil’s Senate exempts workers under 5,000 reais from income tax
 
 `17:20`
 
@@ -726,24 +735,30 @@ Brazil’s Senate voted 61 to 12 on Wednesday to exempt workers earning up to 5,
 
 <sub>Senate Record · Business Daily</sub>
 
-<sub>校验：headline 59 ok；facts 62 ok</sub>
+<sub>校验：headline 65 ok；facts 62 ok</sub>
 
-### Japan raises quake death toll to 14 as bullet trains resume
+### `gl-04` Japan raises quake death toll to 14 as bullet trains resume service
 
 `16:05`
 
-The death toll from Wednesday’s magnitude 7.1 earthquake off northeastern Japan rose to 14, the government said, after rescuers recovered bodies from two collapsed houses in Iwate prefecture. Bullet train service between Tokyo and Aomori resumed at reduced speed. About 9,000 people remain in evacuation centers, and 31,000 homes are still without water. Officials said 11 people are still missing.
+After a magnitude 7.1 earthquake and tsunami hit northeastern Japan on Wednesday and halted bullet trains north of Tokyo, the government raised the death toll to 14 and said service had resumed at reduced speed. Rescuers recovered three more bodies from collapsed houses in Iwate prefecture, and officials said 11 people are still missing. About 9,000 people remain in evacuation centers and 31,000 homes are without water, down from 48,000 at midday. Engineers found cracks in two highway bridges near Kamaishi, which will stay closed for at least a week. The meteorological agency warned of strong aftershocks for several days and urged residents not to return to damaged homes. Schools across Iwate will stay closed until Monday.
+
+*The quake was the strongest to hit the region since 2011, when a magnitude 9.0 earthquake and tsunami killed more than 18,000 people. Stricter building codes and higher seawalls built since then are widely credited with limiting damage along the coast this time.*
 
 <sub>Government Statement · Public Broadcaster</sub>
 
 **Earlier updates**
 
-- `09:15` Japan lifted all tsunami warnings after waves of up to 1.3 meters reached the Iwate coast. The government confirmed six deaths and said the Onagawa nuclear plant showed no abnormalities.
-- `03:40` A magnitude 7.1 earthquake struck off northeastern Japan at 12:20 local time. A tsunami warning was issued for Iwate and Miyagi, and bullet trains north of Tokyo were halted.
+- `12:40` The government raised the death toll to 11 after rescuers found five bodies in two collapsed wooden houses in Iwate. About 12,000 people were in evacuation centers, and 48,000 homes were without running water.
+- `09:15` Japan lifted all tsunami warnings for Iwate and Miyagi after the sea level returned to normal. The death toll rose to six, most of the 87 injured were hurt by falling objects, and the Onagawa nuclear plant reported no abnormalities after inspections of its cooling systems and spent fuel pools.
+- `06:10` Tsunami waves of up to 1.3 meters reached the Iwate coast about 40 minutes after the quake, flooding low-lying streets in three fishing towns. The government confirmed the first two deaths, both in the city of Kamaishi, and said 23 people had been injured.
+- `03:40` A magnitude 7.1 earthquake struck off northeastern Japan at 12:20 local time. A tsunami warning was issued for Iwate and Miyagi prefectures, and bullet trains north of Tokyo were halted while tracks were inspected.
 
-<sub>校验：headline 59 ok；facts 60 ok；node 30 ok；node 30 ok</sub>
+<sub>测试意图：满载长卡：核心事实近 120 词 + 背景近 45 词 + 4 个时间线节点（其中两个 45–50 词），用于测试超一屏展开与视口上推</sub>
 
-### UN climate talks run into overtime over wording on coal phase-out
+<sub>校验：headline 67 warn（故意）；facts 117 warn（故意）；context 43 ok；node 34 ok；node 50 ok；node 44 ok；node 35 ok</sub>
+
+### `gl-05` UN climate talks run into overtime over wording on coal phase-out
 
 `15:50`
 
@@ -753,7 +768,7 @@ Negotiators at the UN climate conference in Belém failed to agree on a final te
 
 <sub>校验：headline 65 ok；facts 70 ok</sub>
 
-### Taiwan’s central bank holds rates steady
+### `gl-06` Taiwan’s central bank holds rates steady
 
 `15:30`
 
@@ -765,7 +780,7 @@ Taiwan’s central bank kept its benchmark rate at 2% on Wednesday, the sixth co
 
 <sub>校验：headline 40 warn（故意）；facts 61 ok</sub>
 
-### India passes law capping airfares on its busiest domestic routes
+### `gl-07` India passes law capping airfares on its busiest domestic routes
 
 `14:55`
 
@@ -775,7 +790,7 @@ India’s parliament approved a bill on Wednesday allowing the aviation ministry
 
 <sub>校验：headline 64 ok；facts 61 ok</sub>
 
-### Kenya and Ethiopia sign deal to share power from new Nile dam
+### `gl-08` Kenya and Ethiopia sign deal to share power from new Nile dam
 
 `14:20`
 
@@ -785,7 +800,7 @@ Kenya will buy up to 400 megawatts of electricity from Ethiopia’s Grand Renais
 
 <sub>校验：headline 61 ok；facts 65 ok</sub>
 
-### Global chip sales rise 18% in November, led by AI servers
+### `gl-09` Global chip sales rise 18% in November, led by AI servers
 
 `13:40`
 
@@ -795,7 +810,7 @@ Worldwide semiconductor sales reached $68 billion in November, 18% more than a y
 
 <sub>校验：headline 57 ok；facts 62 ok</sub>
 
-### Spain’s government survives confidence vote by four seats
+### `gl-10` Spain’s government survives confidence vote by four seats
 
 `13:05`
 
@@ -805,27 +820,43 @@ Spain’s minority government won a confidence vote 178 to 172 on Wednesday, wit
 
 <sub>校验：headline 57 ok；facts 65 ok</sub>
 
-### South Korea’s exports grow for a 14th straight month
+### `gl-25` Japan raises quake death toll to 11 as rescue work continues
+
+`12:40 · Follow-up`
+
+After Wednesday’s magnitude 7.1 earthquake off northeastern Japan, the government raised the death toll to 11 when rescuers found five bodies in two collapsed wooden houses in Iwate prefecture. About 12,000 people were in evacuation centers, and 48,000 homes were without running water. The defense ministry sent 3,000 troops to help with the search, and bullet trains north of Tokyo remained halted.
+
+<sub>Government Statement · Wire A</sub>
+
+**Earlier updates**
+
+- `09:15` Japan lifted all tsunami warnings for Iwate and Miyagi after the sea level returned to normal. The death toll rose to six, most of the 87 injured were hurt by falling objects, and the Onagawa nuclear plant reported no abnormalities after inspections of its cooling systems and spent fuel pools.
+- `06:10` Tsunami waves of up to 1.3 meters reached the Iwate coast about 40 minutes after the quake, flooding low-lying streets in three fishing towns. The government confirmed the first two deaths, both in the city of Kamaishi, and said 23 people had been injured.
+- `03:40` A magnitude 7.1 earthquake struck off northeastern Japan at 12:20 local time. A tsunami warning was issued for Iwate and Miyagi prefectures, and bullet trains north of Tokyo were halted while tracks were inspected.
+
+<sub>校验：headline 60 ok；facts 62 ok；node 50 ok；node 44 ok；node 35 ok</sub>
+
+### `gl-11` South Korea’s exports grow for a 14th straight month
 
 `12:30`
 
 South Korea’s exports rose 9.6% in November from a year earlier to $63 billion, the trade ministry said, driven by semiconductors and ships. Chip exports alone grew 32%. Exports to the United States fell 4% as a 15% tariff on cars took effect, while shipments to Southeast Asia rose 12%. The trade surplus was $8.1 billion, the largest for November on record.
 
-<sub>Trade Ministry Data</sub>
+<sub>Trade Ministry Data · Wire A</sub>
 
 <sub>校验：headline 52 ok；facts 62 ok</sub>
 
-### Australia bans single-use plastic cutlery and bags from July
+### `gl-12` Australia bans single-use plastic cutlery and bags from July
 
 `11:50`
 
 Australia will ban single-use plastic cutlery, plates, straws and lightweight shopping bags nationwide from July 1, the environment minister said on Wednesday. Most states already have partial bans, but rules differ and enforcement is uneven. Businesses that break the rules will face fines of up to A$50,000. Hospitals and care homes will be exempt from the ban on straws. Shops have until July to use up existing stock.
 
-<sub>Government Statement</sub>
+<sub>Wire A</sub>
 
 <sub>校验：headline 60 ok；facts 68 ok</sub>
 
-### Argentina’s monthly inflation slows to 1.9%, lowest in six years
+### `gl-13` Argentina’s monthly inflation slows to 1.9%, lowest in six years
 
 `11:10 · Correction`
 
@@ -837,7 +868,7 @@ This story was corrected to fix the monthly inflation figure, which was 1.9%, no
 
 <sub>校验：headline 64 ok；facts 68 ok</sub>
 
-### Chile opens the world’s largest lithium refinery in Antofagasta
+### `gl-14` Chile opens the world’s largest lithium refinery in Antofagasta
 
 `10:20`
 
@@ -847,21 +878,22 @@ Chile’s state copper company and a South Korean battery maker opened a lithium
 
 <sub>校验：headline 63 ok；facts 63 ok</sub>
 
-### Japan lifts tsunami warnings after quake off northeastern coast
+### `gl-15` Japan lifts tsunami warnings after quake off northeastern coast
 
 `09:15 · Follow-up`
 
-Japan lifted all tsunami warnings on Wednesday morning after waves of up to 1.3 meters reached the coast of Iwate prefecture. The government said six people had died and 87 were injured, most of them by falling objects. The Onagawa nuclear plant showed no abnormalities. Bullet trains north of Tokyo remain suspended while engineers inspect tracks and bridges. Around 40,000 people spent the night in evacuation centers.
+After Wednesday’s magnitude 7.1 earthquake sent tsunami waves onto the Iwate coast, Japan lifted all tsunami warnings in the morning as sea levels returned to normal. The government said six people had died and 87 were injured, most of them by falling objects. The Onagawa nuclear plant showed no abnormalities. Bullet trains north of Tokyo remain suspended while engineers inspect tracks and bridges. Around 40,000 people spent the night in evacuation centers.
 
 <sub>Government Statement · Public Broadcaster</sub>
 
 **Earlier updates**
 
-- `03:40` A magnitude 7.1 earthquake struck off northeastern Japan at 12:20 local time. A tsunami warning was issued for Iwate and Miyagi, and bullet trains north of Tokyo were halted.
+- `06:10` Tsunami waves of up to 1.3 meters reached the Iwate coast about 40 minutes after the quake, flooding low-lying streets in three fishing towns. The government confirmed the first two deaths, both in the city of Kamaishi, and said 23 people had been injured.
+- `03:40` A magnitude 7.1 earthquake struck off northeastern Japan at 12:20 local time. A tsunami warning was issued for Iwate and Miyagi prefectures, and bullet trains north of Tokyo were halted while tracks were inspected.
 
-<sub>校验：headline 63 ok；facts 67 ok；node 30 ok</sub>
+<sub>校验：headline 63 ok；facts 72 ok；node 44 ok；node 35 ok</sub>
 
-### China’s factory prices fall for a 27th month as demand stays weak
+### `gl-16` China’s factory prices fall for a 27th month as demand stays weak
 
 `08:00`
 
@@ -871,7 +903,7 @@ Prices charged by Chinese factories fell 2.3% in November from a year earlier, t
 
 <sub>校验：headline 65 ok；facts 65 ok</sub>
 
-### Nigeria’s naira steadies after central bank sells $2 billion
+### `gl-17` Nigeria’s naira steadies after central bank sells $2 billion
 
 `06:30`
 
@@ -881,7 +913,21 @@ Nigeria’s currency rose 3% against the dollar on Wednesday after the central b
 
 <sub>校验：headline 60 ok；facts 61 ok</sub>
 
-### Magnitude 7.1 earthquake strikes off northeastern Japan
+### `gl-26` Japan confirms first quake deaths as tsunami floods coastal towns
+
+`06:10 · Follow-up`
+
+Tsunami waves of up to 1.3 meters reached the coast of Iwate prefecture about 40 minutes after a magnitude 7.1 earthquake struck offshore on Wednesday, flooding low-lying streets in three fishing towns. The government confirmed two deaths in the city of Kamaishi and said 23 people had been injured. Tsunami warnings remain in place for Iwate and Miyagi, and bullet trains are still halted.
+
+<sub>Government Statement · Public Broadcaster</sub>
+
+**Earlier updates**
+
+- `03:40` A magnitude 7.1 earthquake struck off northeastern Japan at 12:20 local time. A tsunami warning was issued for Iwate and Miyagi prefectures, and bullet trains north of Tokyo were halted while tracks were inspected.
+
+<sub>校验：headline 65 ok；facts 64 ok；node 35 ok</sub>
+
+### `gl-18` Magnitude 7.1 earthquake strikes off northeastern Japan
 
 `03:40 · Follow-up`
 
@@ -891,7 +937,7 @@ A magnitude 7.1 earthquake struck off the coast of northeastern Japan at 12:20 l
 
 <sub>校验：headline 55 ok；facts 68 ok</sub>
 
-### Philippines evacuates 200,000 as typhoon nears Luzon
+### `gl-19` Philippines evacuates 200,000 as typhoon nears Luzon
 
 `01:30`
 
@@ -901,7 +947,7 @@ Authorities in the Philippines moved more than 200,000 people to evacuation cent
 
 <sub>校验：headline 52 ok；facts 65 ok</sub>
 
-### New Zealand will raise the pension age to 67 by 2040
+### `gl-20` New Zealand will raise the pension age to 67 by 2040
 
 `00:20`
 
@@ -913,7 +959,7 @@ New Zealand will gradually raise the age at which people can receive the state p
 
 **—— YESTERDAY ——**
 
-### U.S. Supreme Court agrees to hear challenge to emergency tariff powers
+### `gl-21` U.S. Supreme Court agrees to hear challenge to emergency tariff powers
 
 `22:45`
 
@@ -925,7 +971,7 @@ The U.S. Supreme Court said on Tuesday it would decide whether a 1977 emergency 
 
 <sub>校验：headline 70 warn（故意）；facts 62 ok</sub>
 
-### Mexico City water reserves fall to their lowest level on record
+### `gl-22` Mexico City water reserves fall to their lowest level on record
 
 `21:00`
 
@@ -935,7 +981,7 @@ The reservoirs that supply about a quarter of Mexico City’s water fell to 27% 
 
 <sub>校验：headline 63 ok；facts 61 ok</sub>
 
-### Germany approves €100 billion plan to renew its rail network
+### `gl-23` Germany approves €100 billion plan to renew its rail network
 
 `19:20`
 
@@ -953,13 +999,15 @@ Germany’s parliament approved a plan on Tuesday to spend €100 billion over t
 
 版别：`Europe` · 设备当前时间：Sun Dec 13, 2026 10:00 · 首页显示 5 条（24 小时内 3 条）
 
-覆盖：24 小时内仅 3 条（周日上午，1 条今天 + 2 条 Yesterday）→ 按规格书向前补足到 5 条，出现第二个日期分隔 `Dec 11`；第 6 条不应出现；列表在 ■ 处安静结束。
+覆盖：24 小时内仅 3 条（周日上午，1 条今天 + 2 条 Yesterday）→ 在 72 小时回溯上限内补足到 5 条，出现第二个日期分隔 `Dec 11`；第 6 条不应出现；非数字类轻微勘误（名称写错，eu-01）；列表在 ■ 处安静结束。
 
-### Swiss voters back plan to extend rail tunnel under the Alps
+### `eu-01` Swiss voters back plan to extend rail tunnel under the Alps
 
-`08:20`
+`08:20 · Correction`
 
 Swiss voters approved a 4.6 billion franc expansion of the Lötschberg rail tunnel in a national referendum on Sunday, with 58% voting in favor according to early projections. The project will add a second track to a 14-kilometer section that is currently single-track, allowing twice as many trains between Bern and Milan. Construction is expected to start in 2028 and take nine years.
+
+This story was corrected to fix the name of the tunnel, which is the Lötschberg, not the Gotthard.
 
 <sub>Public Broadcaster</sub>
 
@@ -967,7 +1015,7 @@ Swiss voters approved a 4.6 billion franc expansion of the Lötschberg rail tunn
 
 **—— YESTERDAY ——**
 
-### Portugal’s parliament approves 2027 budget with a small surplus
+### `eu-02` Portugal’s parliament approves 2027 budget with a small surplus
 
 `21:40`
 
@@ -977,7 +1025,7 @@ Portugal’s parliament passed next year’s budget on Saturday, with the main o
 
 <sub>校验：headline 63 ok；facts 60 ok</sub>
 
-### Norway sets record for electric cars at 97% of November sales
+### `eu-03` Norway sets record for electric cars at 97% of November sales
 
 `14:10`
 
@@ -989,7 +1037,7 @@ Electric cars made up 97% of new passenger cars sold in Norway in November, a re
 
 **—— DEC 11 ——**
 
-### ECB keeps rates unchanged and signals no cut before spring
+### `eu-04` ECB keeps rates unchanged and signals no cut before spring
 
 `18:00`
 
@@ -999,7 +1047,7 @@ The European Central Bank kept its deposit rate at 2% on Thursday, the fifth mee
 
 <sub>校验：headline 58 ok；facts 62 ok</sub>
 
-### Poland opens its first offshore wind farm in the Baltic Sea
+### `eu-05` Poland opens its first offshore wind farm in the Baltic Sea
 
 `09:30`
 

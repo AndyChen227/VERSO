@@ -97,3 +97,9 @@
 - 按规格书 v1.2 第 13 节写三份英文样本：普通日（North America）、大事扎堆日 23 条（Global）、平淡日 3 条补足到 5 条（Europe），覆盖续报 + `Earlier updates`、两级勘误、长短标题混排、`Yesterday` 与 `Dec 11` 分隔。见 [docs/samples/](../samples/README.md)。
 - 样本全部虚构，信源用占位名，不挂真实媒体名（仓库公开）。
 - 新增 `tools/check_samples.py` 校验长度并生成 `SAMPLES.md`；`REVIEW-BUNDLE.md` 起包含样本。
+
+### D-16 样本破坏性检查与规格书 v1.3（待 Andy爸爸 确认）
+- Gemini 检查样本 v1，意见与回应见 [docs/reviews/2026-12-09-samples-v1-gemini.md](../reviews/2026-12-09-samples-v1-gemini.md)。
+- 规格书补两条细则成为 [v1.3](../specs/interaction-visual-spec-v1.3.md)：兜底补足最多回溯 72 小时（72 小时内为空时只显示最近 1 条）；中间续报条同时带 `Follow-up` 与自己的 `Earlier updates`，时间线停在它发布时的状态。
+- 样本更新为 v2：满载长卡 gl-04、地震事件扩为首报 + 4 次续报、续报首句前情补强、非数字类轻微勘误、长短信源混排、`SAMPLES.md` 显示条目 id。
+- 待内容阶段采纳：英文标题以主体（国家、机构）开头，便于扫读定位（Gemini 建议）。
