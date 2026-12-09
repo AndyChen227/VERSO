@@ -4,7 +4,8 @@
 
 | 文档 | 版本 | 状态 | 日期 |
 | --- | --- | --- | --- |
-| [交互视觉需求规格书](specs/interaction-visual-spec-v1.1.md) | v1.1 | 当前版本，待 Andy爸爸 Review | 2026-12-09 |
+| [交互视觉需求规格书](specs/interaction-visual-spec-v1.2.md) | v1.2 | **已确认定稿** | 2026-12-09 |
+| [交互视觉需求规格书](specs/interaction-visual-spec-v1.1.md) | v1.1 | 已被 v1.2 替代 | 2026-12-09 |
 | [交互视觉需求规格书](specs/interaction-visual-spec-v1.0.md) | v1.0 | 已被 v1.1 替代 | 2026-12-09 |
 
 ## 决策日志（docs/decisions/）
