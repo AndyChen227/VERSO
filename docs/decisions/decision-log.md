@@ -78,3 +78,9 @@
 ### D-12 建立项目仓库（14:34–14:56，生效）
 - 所有项目过程文档放入仓库 AndyChen227/VERSO 并持续维护：规格书放 `docs/specs/`，决策日志放 `docs/decisions/`，评审记录放 `docs/reviews/`。
 - 为便于 Gemini 通过链接直接读取，仓库在项目进行期间设为公开，项目完成后改回私有。
+
+### D-13 规格书 v1.1（15:10 前后，待 Review）
+- Gemini 第一轮评审 v1.0，意见与回应见 [docs/reviews/2026-12-09-spec-v1.0-gemini.md](../reviews/2026-12-09-spec-v1.0-gemini.md)。修订后为 [v1.1](../specs/interaction-visual-spec-v1.1.md)。
+- 双方一致并提交 Andy爸爸 确认：原卡标签 `Follow-up`；第一版只做 iPhone 竖屏；版别切换用系统原生下拉菜单。
+- 新增待 Andy爸爸 决定：品牌名 `BRIEF` 还是 `VERSO`。
+- 唯一分歧已按 Claude 方案落定（版别主行折行时设置图标对齐第一行），理由见评审记录；Andy爸爸 可推翻。

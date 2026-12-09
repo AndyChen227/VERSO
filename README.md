@@ -26,7 +26,8 @@
 
 ## 给 Gemini 的直读链接
 
-- 规格书 v1.0：https://raw.githubusercontent.com/AndyChen227/VERSO/main/docs/specs/interaction-visual-spec-v1.0.md
+- 规格书（当前 v1.1）：https://raw.githubusercontent.com/AndyChen227/VERSO/main/docs/specs/interaction-visual-spec-v1.1.md
+- 最新评审记录：https://raw.githubusercontent.com/AndyChen227/VERSO/main/docs/reviews/2026-12-09-spec-v1.0-gemini.md
 - 决策日志：https://raw.githubusercontent.com/AndyChen227/VERSO/main/docs/decisions/decision-log.md
 
 > 仓库在项目进行期间公开，以便 Gemini 读取；项目完成后改回私有。不要在仓库中存放任何密钥、账号或个人信息。
