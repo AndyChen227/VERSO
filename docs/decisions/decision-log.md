@@ -117,3 +117,7 @@
 - Gemini 评审原型截图，Claude 逐条对照原图核对，见 [评审记录](../reviews/2026-12-10-prototype-v1-gemini.md)。3 个必改项里，1A、2B、3 与截图不符，没有改。
 - 已改：设置面板分段控件选中块改为纸色 + 极细描边、去阴影；Text Size 滑块改为单色；眉标与版别主行间距 3pt → 5pt；版别主行封顶默认 48pt。
 - 调参面板新增：版别主行封顶（34–60pt）、设置图标 Sliders / Ellipsis 切换，交给真机决定。
+
+### D-20 原型复核通过，进入真机验证（生效）
+- Gemini 复核修订后的截图，确认无新的必改项，可以进入真机验证。
+- Andy爸爸 按 [design/DEVICE-TEST.md](../../design/DEVICE-TEST.md) 在 iPhone 上实测第 12 节各项，结果回来后定稿 Design Tokens，发布规格书下一版。
