@@ -8,6 +8,7 @@
 
 ## 原型说明
 
+- 评审用 PDF：`review/REVIEW-MOCKUPS.pdf`（由截图生成，`tools/build-review-mockups.py`）。
 - 打开方式：Claude 上的私有链接（见决策日志 D-18），或下载 `prototypes/index.html` 用 iPhone Safari 打开。
 - 三套版别对应三份样本；每套版别使用样本里的模拟设备时间（North America / Global 为 Dec 9 18:30，Europe 为 Dec 13 10:00）。
 - 已实现：双层报头随滚动连续收缩；版别原生风格下拉菜单与 0.25s 交叉淡化；手风琴多开、临界阻尼弹簧、正文淡入延迟；以被点击行为锚点的视口规则；4% 按压反馈（滚动即取消）；`Earlier updates` 时间线；元信息折行时行首 `·` 隐藏；日期分隔与 72 小时补足规则；`■` 结束；设置半屏面板（Appearance / Text Size / Language + 页脚）；深浅模式；Text Size xSmall–AX5；减弱动态效果；VoiceOver 标签。
