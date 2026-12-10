@@ -33,7 +33,7 @@
 - **高保真截图（PDF）**：`review/REVIEW-MOCKUPS.pdf`，全部截图加说明，下载后作为来源上传；由 `tools/build-review-mockups.py` 生成。
 
 - 规格书（当前 v1.3 定稿）：https://raw.githubusercontent.com/AndyChen227/VERSO/main/docs/specs/interaction-visual-spec-v1.3.md
-- 最新评审记录：https://raw.githubusercontent.com/AndyChen227/VERSO/main/docs/reviews/2026-12-09-spec-v1.0-gemini.md
+- 最新评审记录：https://raw.githubusercontent.com/AndyChen227/VERSO/main/docs/reviews/2026-12-10-prototype-v1-gemini.md
 - 决策日志：https://raw.githubusercontent.com/AndyChen227/VERSO/main/docs/decisions/decision-log.md
 
 > 仓库在项目进行期间公开，以便 Gemini 读取；项目完成后改回私有。不要在仓库中存放任何密钥、账号或个人信息。
