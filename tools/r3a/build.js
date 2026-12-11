@@ -61,7 +61,7 @@ const css = f => `@font-face{font-family:Cand;src:url(data:font/ttf;base64,${b64
   for (const s of stats) {
     await mp.setContent(`<html lang="en"><style>@font-face{font-family:Cand;src:url(data:font/ttf;base64,${b64(path.join(ROOT, 'design/fonts', s.f.file))});font-weight:200 900}
       #h{font-family:Cand;font-weight:600;text-wrap:balance}#p{font-family:Cand;font-size:${T.body}px;line-height:${T.bodyLh}px;width:353px;text-align:justify;hyphens:manual}</style><div id=h></div><p id=p></p>`);
-    await mp.evaluate(() => document.fonts.ready);
+    await mp.evaluate(() => Promise.all(["400 16px Cand", "600 18px Cand"].map(f => document.fonts.load(f))));
     s.lines = await mp.evaluate(({ H }) => { const d = document.getElementById('h'), out = {};
       for (const w of [353, 301]) for (const sz of [18, 18.5, 19, 20]) { const lh = Math.round(sz * 1.3); d.style.cssText = `font-size:${sz}px;line-height:${lh}px;width:${w}px`; const c = {}; for (const h of H) { d.textContent = h; const n = Math.round(d.offsetHeight / lh); c[n] = (c[n] || 0) + 1; } out[w + '/' + sz] = c; }
       return out; }, { H });

@@ -1,6 +1,6 @@
 # VERSO 评审合集（自动生成，勿直接编辑）
 
-包含：当前规格书 `docs/specs/interaction-visual-spec-v1.3.md`、决策日志、最新评审记录 `docs/reviews/2026-12-10-prototype-v1-andy.md`、进行中的研究（docs/research/）、设计与原型说明 `design/README.md`、内容样本 `docs/samples/SAMPLES.md`。源文件见仓库 docs/ 目录。
+包含：当前规格书 `docs/specs/interaction-visual-spec-v1.3.md`、决策日志、最新评审记录 `docs/reviews/2026-12-11-r3b-gemini.md`、进行中的研究（docs/research/）、设计与原型说明 `design/README.md`、内容样本 `docs/samples/SAMPLES.md`。源文件见仓库 docs/ 目录。
 
 ---
 
@@ -529,24 +529,52 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 - Andy爸爸 同意 Claude 的推荐：VERSO 的标题、报头与正文衬线字体使用 Source Serif 4（Adobe，SIL OFL，内嵌进 App，免授权费）。理由：有小型大写与旧式数字；两端对齐时词距最紧。界面文字（时间、标签、按钮）仍用 SF Pro。
 - 下一步：R3b，用 Source Serif 4 做方向 A（单栏）与方向 B（左时间栏）样张。
 
-### D-25 R3b 方向样张（待评审）
+### D-25 R3b 方向样张（已评审，见 D-26）
 - 用 Source Serif 4 做出方向 A（单栏）与方向 B（左时间栏）样张，见 [design/r3/r3b-directions.pdf](../../design/r3/r3b-directions.pdf)。两者共用 R2 共识的新报头、分级线条、18.5pt 标题、小型大写导语与两端对齐正文。
 - 实测：A 首屏 7 条，46 条标题 0 条三行；B 首屏 8 条，但标题栏窄 70pt，18.5pt 下有 9 条三行，且 12 小时制“12:30 PM”放不进 58pt 左栏。
 - Claude 倾向 A；待 Gemini 评审、Andy爸爸 选择。
 
+### D-26 R3b 第二轮：A′ 与 C（待 Andy爸爸 选择）
+- Gemini 评审 R3b：放弃 B、支持 A，并提出方向 C（居中报头 + 展开专栏框）。逐条核对见 [评审记录](../reviews/2026-12-11-r3b-gemini.md)。
+- 做出 [design/r3/r3b2-directions.pdf](../../design/r3/r3b2-directions.pdf)：A′（单栏修订版）与 C。两者共有的修改：报头大字号自动换行（North America 1×–2× 无重叠）、深色发丝线 #45433D、断词最短词长 5、导语小型大写最多 3 词、EARLIER UPDATES 短线、时间线时间悬挂 64pt、报头上方 12pt。C 另有居中报头、下滚收缩为一行、展开时页边 1.5pt 竖线。
+- 实测：首屏都是 7 条；标题 0 条三行；两端对齐松行 90/420 → 77/418（减轻，不能消除）。
+- 纸色（Mineral #F6F4EE）按 R2 约定不在本轮，R4 单独决定。
+- 更正：r3a-fonts.pdf 中 301pt 窄栏的标题行数曾用替代字体量出，已修正重出；353pt 结论与 D-24 不受影响。
+- Claude 倾向 C；两项（报头、展开框）可以单独选。
+
+
 ---
 
-# 评审记录 · 原型 v1 · Andy爸爸 真机反馈
+# Gemini 评审：R3b 方向样张（r3b-directions.pdf）
 
-日期：2026-12-10（太平洋时间）· 对象：可交互原型 v1（D-18/D-19）
+- 评审对象：[design/r3/r3b-directions.pdf](../../design/r3/r3b-directions.pdf)（方向 A 单栏 vs B 左时间栏）
+- 评审人：Gemini（经 Andy爸爸 转来，2026-12-10 晚）
+- 处理人：Claude，2026-12-11
+- 结果：[design/r3/r3b2-directions.pdf](../../design/r3/r3b2-directions.pdf)（A′ 修订版 + 新方向 C），决策日志 D-26
 
-| # | 反馈（原话要点） | 性质 | 处理 |
-| --- | --- | --- | --- |
-| 1 | 整体视觉可用，作为功能性 App 还算凑合；但如果目标是让用户眼前一亮、以视觉风格为核心卖点，远远不够。先研究想要的视觉效果应具备哪些特征、如何实现，可以多花时间，不急于出版本 | 方向性，**最优先** | 启动视觉方向研究，见 [docs/research/visual-direction/](../research/visual-direction/README.md)；暂停出新版本 |
-| 2 | 标题字体过大，很多标题占三行，体验非常不好 | 排版 | 待视觉方向确定后处理 |
-| 3 | 行尾经常空出很多，应像微信等 App 一样让每行看起来长度差不多 | 排版 | 待处理；涉及规格书第 8 节“左对齐、不两端对齐、不断词”的规则，需要改 |
-| 4 | 展开交互太粗糙。点击展开，再点收回；如果没收回就去展开另一条，前一条自动收回，**每次最多只有一条展开** | 交互，明确决定 | 推翻规格书第 3 节“允许多条同时展开”，下一版规格书修改 |
-| 5 | 标题和正文的字号要再好好商榷 | 排版 | 与第 2 条一并处理 |
+> 说明：以下为 Gemini 意见要点的整理，不是原文全文。
+
+## Gemini 的结论
+放弃 B，支持 A；同时提出方向 C：居中大刊报头（居中字标 + 居中第二行“版别 ⌄ · 日期”+ 双线，下滚收缩为一行）+ 展开态嵌入式专栏框（左侧 1.5pt 竖线、时间悬挂）。
+
+## 逐条核对与处理
+
+| Gemini 的意见 | 核对 | 处理与实测 |
+| --- | --- | --- |
+| 放弃 B，选 A | 同意 | B 退出。 |
+| 必改 1：报头第二行（版别 + 日期）在大字号下碰撞 | 成立；描述有误 | 原图并没有“Global ⌄ 24pt”和“WED, DEC 9 11pt”，实际是 17pt 小型大写版别与 13pt “Wednesday, December 9” 同一行。用 North America 做 1×–2× 压力测试：A′ 在 1.18× 起日期自动换行，C 在 1.35× 起改为两行居中，5 档均无重叠或溢出。 |
+| 必改 2：两端对齐“河流” | 成立 | 断词最短词长 7 → 5。46 段正文中词距 ≥ 正常空格 2 倍的行：90/420 → 77/418；中位词距 1.55× → 1.50×。能减轻不能消除，这是两端对齐的固有代价（iOS 只会拉宽词距），以真机 TextKit 为准。 |
+| 必改 3：深色模式细线与背景短线几乎看不见 | 部分成立 | 深色发丝线 #33322E → #45433D（对比度 1.34 → 1.74:1）。背景短线用三级文字色 #8C867B（4.77:1），不暗，未改。 |
+| 建议：时间线时间悬挂到左侧 ≥64pt | 采纳 | 64pt 悬挂栏；跨日时间分两行（Dec 9 / 12:40 PM）。节点正文松行 6/65 → 13/80。 |
+| 建议：单条展开加更明确边界 | 放进 C | 页边 1.5pt 竖线 + 上下边线加深；竖线在页边距内，不占正文宽度。A′ 不加，便于对比。 |
+| 建议：EARLIER UPDATES 改短线 | 采纳 | 与背景段 28pt 短线统一。 |
+| 可选：导语小型大写只到 3 词或第一个数字前 | 采纳 | 最多 3 词，遇含数字的词停在其前，遇标点停在其后。 |
+| 可选：报头上方 ≥12pt | 采纳 | 4pt → 12pt。 |
+| 建议：改用 Mineral #F6F4EE 纸色 | 暂不改 | R2 约定颜色不作本轮变量，R4 单独问 Andy爸爸。评审提到的“第 7 页 Current/Mineral/Cool 三色色条”不在这份 PDF 里；色条在 r3a-fonts.pdf 第 5 页，只有 #F5F1E8 与 #F6F4EE 两色。 |
+| 页码引用 | 有误 | 评审称深色首页在第 5 页，实际第 3 页（第 4、5 页是 gl-04 浅色、深色）。 |
+
+## Claude 自查更正
+r3a-fonts.pdf 中“301pt 窄栏下三款都是 0 条三行”有误：测量在字体加载完成前进行，量到的是替代字体。已修正脚本、重新生成 r3a（301pt / 18.5pt 下三行数：Newsreader 0、Source Serif 4 1、Literata 12）。353pt 全宽的结论（三款 0 条三行）和选 Source Serif 4 的理由不受影响。
 
 ---
 
@@ -589,7 +617,7 @@ R1 报告存放：`claude-r1.md`、`gemini-r1.md`（本目录）。
 | R1 | 完成 | [gemini-r1.md](gemini-r1.md)、[claude-r1.md](claude-r1.md) |
 | R2 | 完成，Andy爸爸 确认（D-22） | [gemini-r2.md](gemini-r2.md)、[claude-r2.md](claude-r2.md) |
 | R3a 字体对比 | 完成：Source Serif 4（D-24），正文两端对齐（D-23） | [design/r3/r3a-fonts.pdf](../../../design/r3/r3a-fonts.pdf)，数据 `design/r3/r3a-stats.json`，脚本 `tools/r3a/` |
-| R3b 方向样张 | 样张已出，待 Gemini 评审与 Andy爸爸 选择 | [design/r3/r3b-directions.pdf](../../../design/r3/r3b-directions.pdf)，数据 `design/r3/r3b-stats.json`，模板 `design/r3/src/`，脚本 `tools/r3b/` |
+| R3b 方向样张 | 第一轮 A vs B 已评审（B 退出）；第二轮 A′ vs C 已出，待 Andy爸爸 选择（D-26） | 第一轮 [r3b-directions.pdf](../../../design/r3/r3b-directions.pdf)，第二轮 [r3b2-directions.pdf](../../../design/r3/r3b2-directions.pdf)，数据 `design/r3/r3b*-stats.json`，模板 `design/r3/src/`，脚本 `tools/r3b/` |
 
 ---
 

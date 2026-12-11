@@ -55,31 +55,75 @@ html.B .open .body>*{grid-column:2}
 html.B .open .body .nodes{grid-column:1 / span 2}
 html.B .nd{--ndrail:var(--rail)}
 html.B .open .body::before{content:"";grid-column:1;grid-row:1 / span 20;justify-self:end;width:.5px;background:var(--line);margin-right:-6px}
+/* ===== R3b 第二轮（html.v2）：A′ 与 C ===== */
+html.v2{--ts:1;--hang:64px}
+html.v2.dark{--line:#45433D}
+html.v2 .mast{padding-top:12px}
+html.v2 .erow{flex-wrap:wrap;column-gap:12px;row-gap:2px}
+html.v2 .ed{font-size:calc(17px*var(--ts));line-height:calc(22px*var(--ts))}
+html.v2 .ed .chev{font-size:calc(13px*var(--ts))}
+html.v2 .date{font-size:calc(13px*var(--ts));line-height:calc(18px*var(--ts))}
+html.v2 .nw{white-space:nowrap}
+/* C：居中报头 */
+html.C .rail{display:none}html.C .item{display:block}
+html.C .mrow{justify-content:center;position:relative}
+html.C .wm{font-size:27px;line-height:34px;letter-spacing:.34em;margin:0 -.34em 0 0}
+html.C .gear{position:absolute;right:0;top:50%;margin-top:-11px}
+html.C .erow{justify-content:center;text-align:center;margin-top:4px;padding-bottom:10px;column-gap:0}
+html.C .ed{font-size:calc(15px*var(--ts));letter-spacing:.12em}
+html.C .date{font:400 calc(15px*var(--ts))/calc(22px*var(--ts)) var(--serif);font-variant-caps:all-small-caps;letter-spacing:.12em;color:var(--s)}
+html.C .sep{font:400 calc(15px*var(--ts))/calc(22px*var(--ts)) var(--serif);color:var(--t);padding:0 .5em}
+html.C .erow.stack{flex-direction:column;align-items:center}html.C .erow.stack .sep{display:none}
+html:not(.C) .sep{display:none}
+/* 收缩态（下滚后） */
+html.v2 .mast.mini .wm{display:none}
+html.v2 .mast.mini .erow{margin-top:0;padding:8px 0 8px}
+html.v2 .mast.mini .mrow{position:absolute;right:var(--m);margin-top:8px}
+html.v2 .mast.mini .date,html.v2 .mast.mini .sep{display:none}
+html.C .mast.mini .gear{position:static;margin:0;display:block}
+html.v2 .mini+.rule2{border-top-width:.5px;height:0;border-bottom:0}
+/* 导语、断词后的正文不变；EARLIER UPDATES 改为短线 */
+html.v2 .eu{border-top:0;padding-top:0;margin-top:18px}
+html.v2 .eu::before{content:"";display:block;width:28px;border-top:.75px solid var(--t);margin-bottom:10px}
+/* 时间线节点：时间悬挂在左侧 64pt 栏 */
+html.v2 .nd{display:grid;grid-template-columns:var(--hang) minmax(0,1fr);column-gap:12px}
+html.v2 .nd time{display:block;margin:2px 0 0;line-height:18px}
+/* C：展开态专栏框（左侧页边竖线 + 上下边线加深） */
+html.C .item.open{position:relative;border-top-color:var(--s)}
+html.C .item.open+.item,html.C .item.open+.div{border-top-color:var(--s)}
+html.C .item.open::before{content:"";position:absolute;left:-11px;top:17px;bottom:22px;width:1.5px;background:var(--s)}
 .end{padding:44px var(--m) 70px}.end i{display:block;width:8px;height:8px;background:var(--t)}
 </style></head>
 <body><div class="status"><span class="tm" id="stm"></span><span class="isl"></span>
 <svg width="78" height="13" viewBox="0 0 78 13" fill="currentColor"><rect x="0" y="8" width="3" height="5" rx="1"/><rect x="5" y="5.5" width="3" height="7.5" rx="1"/><rect x="10" y="3" width="3" height="10" rx="1"/><rect x="15" y="0" width="3" height="13" rx="1"/><path d="M31 3.2a9.5 9.5 0 0 1 13 0l-1.4 1.5a7.5 7.5 0 0 0-10.2 0zM33.7 6.1a5.6 5.6 0 0 1 7.6 0l-1.4 1.5a3.6 3.6 0 0 0-4.8 0zM37.5 9l1.9 2-1.9 2-1.9-2z"/><rect x="51" y="0.5" width="24" height="12" rx="3.5" fill="none" stroke="currentColor" opacity=".4"/><rect x="53" y="2.5" width="18" height="8" rx="2"/></svg></div>
-<header class="mast"><div class="mrow"><div class="wm">VERSO</div>
+<header class="mast" id="mast"><div class="mrow"><div class="wm">VERSO</div>
 <svg class="gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/><circle cx="15" cy="6" r="2.2" fill="var(--bg)"/><circle cx="8" cy="12" r="2.2" fill="var(--bg)"/><circle cx="17" cy="18" r="2.2" fill="var(--bg)"/></svg></div>
-<div class="erow"><span class="ed" id="ed"></span><span class="date" id="date"></span></div></header>
+<div class="erow" id="erow"><span class="ed" id="ed"></span><span class="sep">·</span><span class="date" id="date"></span></div></header>
 <div class="rule2"></div>
 <main id="list"></main>
 <script>
 {
 const DATA = __DATA__;
+// 导语小型大写：最多 3 个词；遇到含数字的词停在它前面；遇到以标点结尾的词停在它后面
+window.ledeN = w => { let n = 0; for (const x of w) { if (n >= 3) break; if (/\d/.test(x) && n > 0) break; n++; if (/[,;:.]$/.test(x)) break; } return n; };
 const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], DAY = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], MONL = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const P = s => { const m = s.match(/(\d+)-(\d+)-(\d+)T(\d+):(\d+)/); return new Date(+m[1], m[2]-1, +m[3], +m[4], +m[5]); };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const day0 = d => new Date(d.getFullYear(), d.getMonth(), d.getDate());
-window.render = ({ ed, dir, dark, open, h12 }) => {
-  document.documentElement.className = dir + (dark ? " dark" : "");
+window.render = ({ ed, dir, dark, open, h12, v2, ts, mini }) => {
+  document.documentElement.className = dir + (v2 ? " v2" : "") + (dark ? " dark" : "");
+  document.documentElement.style.setProperty("--ts", ts || 1);
+  document.getElementById("mast").classList.toggle("mini", !!mini);
   const hm = d => { const mm = String(d.getMinutes()).padStart(2,"0"); if (h12) return (d.getHours()%12||12) + ":" + mm + " " + (d.getHours()<12?"AM":"PM"); return String(d.getHours()).padStart(2,"0") + ":" + mm; };
   const s = DATA[ed], now = P(s.now), items = s.items.slice().sort((a,b) => P(b.published_at) - P(a.published_at));
   let rows = items.filter(i => now - P(i.published_at) < 864e5);
   if (rows.length < 5) { const lb = items.filter(i => now - P(i.published_at) < 3*864e5); rows = lb.length ? lb.slice(0,5) : items.slice(0,1); }
   document.getElementById("stm").textContent = hm(now).replace(/ (AM|PM)/, "");
-  document.getElementById("ed").innerHTML = esc(ed) + '<span class="chev">⌄</span>';
-  document.getElementById("date").textContent = DAY[now.getDay()] + ", " + MONL[now.getMonth()] + " " + now.getDate();
+  const ew = ed.split(" "), elast = ew.pop();
+  document.getElementById("ed").innerHTML = (ew.length ? esc(ew.join(" ")) + " " : "") + '<span class="nw">' + esc(elast) + '<span class="chev">⌄</span></span>';
+  document.getElementById("date").textContent = dir === "C" ? DAY[now.getDay()].slice(0,3) + ", " + MON[now.getMonth()] + " " + now.getDate() : DAY[now.getDay()] + ", " + MONL[now.getMonth()] + " " + now.getDate();
+  const er = document.getElementById("erow"); er.classList.remove("stack");
+  if (dir === "C") { const kids = [...er.children].filter(k => getComputedStyle(k).display !== "none"); const tops = new Set(kids.map(k => Math.round(k.getBoundingClientRect().top))); if (tops.size > 1 || er.scrollWidth > er.clientWidth) er.classList.add("stack"); }
   let html = "", last = 0, first = true;
   for (const it of rows) {
     const d = P(it.published_at), gap = Math.round((day0(now) - day0(d)) / 864e5);
@@ -92,8 +136,8 @@ window.render = ({ ed, dir, dark, open, h12 }) => {
     const isOpen = open === it.id;
     let body = "";
     if (isOpen) {
-      const w = it.facts.split(" "), lede = w.slice(0,4).join(" ").replace(/­/g,""), rest = w.slice(4).join(" ");
-      const nodes = (it.earlier_updates || []).slice().sort((a,b) => P(b.at) - P(a.at)).map(n => { const nd = P(n.at); const st = day0(nd) - day0(d) === 0 ? hm(nd) : MON[nd.getMonth()] + " " + nd.getDate() + ", " + hm(nd); return `<div class="nd"><time>${st}</time><div class="node">${esc(n.text)}</div></div>`; }).join("");
+      const w = it.facts.split(" "), n = v2 ? window.ledeN(w) : 4, lede = w.slice(0,n).join(" ").replace(/­/g,""), rest = w.slice(n).join(" ");
+      const nodes = (it.earlier_updates || []).slice().sort((a,b) => P(b.at) - P(a.at)).map(n => { const nd = P(n.at); const st = day0(nd) - day0(d) === 0 ? hm(nd) : MON[nd.getMonth()] + " " + nd.getDate() + (v2 ? "<br>" : ", ") + hm(nd); return `<div class="nd"><time>${st}</time><div class="node">${esc(n.text)}</div></div>`; }).join("");
       body = `<div class="body"><p class="facts"><span class="lede">${esc(lede)}</span> ${esc(rest)}</p>${it.context ? `<p class="ctx">${esc(it.context)}</p>` : ""}${it.correction_note ? `<p class="note">${esc(it.correction_note)}</p>` : ""}<div class="src">${it.sources.map(esc).join(" · ")}</div>${nodes ? `<div class="eu">Earlier updates</div><div class="nodes">${nodes}</div>` : ""}</div>`;
     }
     html += `<article class="item${first ? " first" : ""}${isOpen ? " open" : ""}" data-id="${it.id}"><div class="rail">${hm(d)}</div><div><h3 class="hl">${esc(it.headline)}</h3><div class="meta">${dir === "B" ? labs : meta}</div></div>${body}</article>`;

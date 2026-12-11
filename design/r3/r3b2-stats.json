@@ -1,0 +1,136 @@
+{
+ "hyphenMinWordLength": 5,
+ "A": {
+  "firstScreen": 7,
+  "mastHeight": 147,
+  "mast": [
+   {
+    "ts": 1,
+    "dateOwnLine": false,
+    "edLines": 1,
+    "overlap": false,
+    "overflow": false,
+    "mastHeight": 147
+   },
+   {
+    "ts": 1.18,
+    "dateOwnLine": true,
+    "edLines": 1,
+    "overlap": false,
+    "overflow": false,
+    "mastHeight": 173
+   },
+   {
+    "ts": 1.35,
+    "dateOwnLine": true,
+    "edLines": 1,
+    "overlap": false,
+    "overflow": false,
+    "mastHeight": 181
+   },
+   {
+    "ts": 1.65,
+    "dateOwnLine": true,
+    "edLines": 1,
+    "overlap": false,
+    "overflow": false,
+    "mastHeight": 194
+   },
+   {
+    "ts": 2,
+    "dateOwnLine": true,
+    "edLines": 1,
+    "overlap": false,
+    "overflow": false,
+    "mastHeight": 209
+   }
+  ]
+ },
+ "C": {
+  "firstScreen": 7,
+  "mastHeight": 141,
+  "mast": [
+   {
+    "ts": 1,
+    "dateOwnLine": false,
+    "edLines": 1,
+    "overlap": false,
+    "overflow": false,
+    "mastHeight": 141
+   },
+   {
+    "ts": 1.18,
+    "dateOwnLine": false,
+    "edLines": 1,
+    "overlap": false,
+    "overflow": false,
+    "mastHeight": 144
+   },
+   {
+    "ts": 1.35,
+    "dateOwnLine": true,
+    "edLines": 1,
+    "overlap": false,
+    "overflow": false,
+    "mastHeight": 180
+   },
+   {
+    "ts": 1.65,
+    "dateOwnLine": true,
+    "edLines": 1,
+    "overlap": false,
+    "overflow": false,
+    "mastHeight": 195
+   },
+   {
+    "ts": 2,
+    "dateOwnLine": true,
+    "edLines": 1,
+    "overlap": false,
+    "overflow": false,
+    "mastHeight": 210
+   }
+  ]
+ },
+ "justify": {
+  "facts_old": {
+   "lines": 420,
+   "gapMedian": 1.55,
+   "gap90": 2.32,
+   "gapMax": 4.25,
+   "looseLines": 90
+  },
+  "facts_hyph5": {
+   "lines": 418,
+   "gapMedian": 1.5,
+   "gap90": 2.3,
+   "gapMax": 4.25,
+   "looseLines": 77
+  },
+  "facts_new": {
+   "lines": 417,
+   "gapMedian": 1.54,
+   "gap90": 2.29,
+   "gapMax": 6.07,
+   "looseLines": 81
+  },
+  "nodes_353": {
+   "lines": 65,
+   "gapMedian": 1.33,
+   "gap90": 2,
+   "gapMax": 2.16,
+   "looseLines": 6
+  },
+  "nodes_277": {
+   "lines": 80,
+   "gapMedian": 1.42,
+   "gap90": 2.71,
+   "gapMax": 3.51,
+   "looseLines": 13
+  }
+ },
+ "ledeWords": {
+  "2": 3,
+  "3": 43
+ }
+}

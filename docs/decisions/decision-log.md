@@ -141,7 +141,16 @@
 - Andy爸爸 同意 Claude 的推荐：VERSO 的标题、报头与正文衬线字体使用 Source Serif 4（Adobe，SIL OFL，内嵌进 App，免授权费）。理由：有小型大写与旧式数字；两端对齐时词距最紧。界面文字（时间、标签、按钮）仍用 SF Pro。
 - 下一步：R3b，用 Source Serif 4 做方向 A（单栏）与方向 B（左时间栏）样张。
 
-### D-25 R3b 方向样张（待评审）
+### D-25 R3b 方向样张（已评审，见 D-26）
 - 用 Source Serif 4 做出方向 A（单栏）与方向 B（左时间栏）样张，见 [design/r3/r3b-directions.pdf](../../design/r3/r3b-directions.pdf)。两者共用 R2 共识的新报头、分级线条、18.5pt 标题、小型大写导语与两端对齐正文。
 - 实测：A 首屏 7 条，46 条标题 0 条三行；B 首屏 8 条，但标题栏窄 70pt，18.5pt 下有 9 条三行，且 12 小时制“12:30 PM”放不进 58pt 左栏。
 - Claude 倾向 A；待 Gemini 评审、Andy爸爸 选择。
+
+### D-26 R3b 第二轮：A′ 与 C（待 Andy爸爸 选择）
+- Gemini 评审 R3b：放弃 B、支持 A，并提出方向 C（居中报头 + 展开专栏框）。逐条核对见 [评审记录](../reviews/2026-12-11-r3b-gemini.md)。
+- 做出 [design/r3/r3b2-directions.pdf](../../design/r3/r3b2-directions.pdf)：A′（单栏修订版）与 C。两者共有的修改：报头大字号自动换行（North America 1×–2× 无重叠）、深色发丝线 #45433D、断词最短词长 5、导语小型大写最多 3 词、EARLIER UPDATES 短线、时间线时间悬挂 64pt、报头上方 12pt。C 另有居中报头、下滚收缩为一行、展开时页边 1.5pt 竖线。
+- 实测：首屏都是 7 条；标题 0 条三行；两端对齐松行 90/420 → 77/418（减轻，不能消除）。
+- 纸色（Mineral #F6F4EE）按 R2 约定不在本轮，R4 单独决定。
+- 更正：r3a-fonts.pdf 中 301pt 窄栏的标题行数曾用替代字体量出，已修正重出；353pt 结论与 D-24 不受影响。
+- Claude 倾向 C；两项（报头、展开框）可以单独选。
+

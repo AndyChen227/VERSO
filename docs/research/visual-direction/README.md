@@ -37,4 +37,4 @@ R1 报告存放：`claude-r1.md`、`gemini-r1.md`（本目录）。
 | R1 | 完成 | [gemini-r1.md](gemini-r1.md)、[claude-r1.md](claude-r1.md) |
 | R2 | 完成，Andy爸爸 确认（D-22） | [gemini-r2.md](gemini-r2.md)、[claude-r2.md](claude-r2.md) |
 | R3a 字体对比 | 完成：Source Serif 4（D-24），正文两端对齐（D-23） | [design/r3/r3a-fonts.pdf](../../../design/r3/r3a-fonts.pdf)，数据 `design/r3/r3a-stats.json`，脚本 `tools/r3a/` |
-| R3b 方向样张 | 样张已出，待 Gemini 评审与 Andy爸爸 选择 | [design/r3/r3b-directions.pdf](../../../design/r3/r3b-directions.pdf)，数据 `design/r3/r3b-stats.json`，模板 `design/r3/src/`，脚本 `tools/r3b/` |
+| R3b 方向样张 | 第一轮 A vs B 已评审（B 退出）；第二轮 A′ vs C 已出，待 Andy爸爸 选择（D-26） | 第一轮 [r3b-directions.pdf](../../../design/r3/r3b-directions.pdf)，第二轮 [r3b2-directions.pdf](../../../design/r3/r3b2-directions.pdf)，数据 `design/r3/r3b*-stats.json`，模板 `design/r3/src/`，脚本 `tools/r3b/` |
