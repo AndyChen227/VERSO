@@ -140,3 +140,8 @@
 ### D-24 字体选定 Source Serif 4（生效）
 - Andy爸爸 同意 Claude 的推荐：VERSO 的标题、报头与正文衬线字体使用 Source Serif 4（Adobe，SIL OFL，内嵌进 App，免授权费）。理由：有小型大写与旧式数字；两端对齐时词距最紧。界面文字（时间、标签、按钮）仍用 SF Pro。
 - 下一步：R3b，用 Source Serif 4 做方向 A（单栏）与方向 B（左时间栏）样张。
+
+### D-25 R3b 方向样张（待评审）
+- 用 Source Serif 4 做出方向 A（单栏）与方向 B（左时间栏）样张，见 [design/r3/r3b-directions.pdf](../../design/r3/r3b-directions.pdf)。两者共用 R2 共识的新报头、分级线条、18.5pt 标题、小型大写导语与两端对齐正文。
+- 实测：A 首屏 7 条，46 条标题 0 条三行；B 首屏 8 条，但标题栏窄 70pt，18.5pt 下有 9 条三行，且 12 小时制“12:30 PM”放不进 58pt 左栏。
+- Claude 倾向 A；待 Gemini 评审、Andy爸爸 选择。

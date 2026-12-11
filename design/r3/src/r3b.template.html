@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=393">
+<title>VERSO R3b specimen</title>
+<style>
+@font-face{font-family:SS4;src:url(data:font/ttf;base64,__FONT__) format("truetype");font-weight:200 900}
+:root{--bg:#F5F1E8;--p:#26251F;--s:#5A564D;--t:#6F695E;--line:#DDD6C8;--rule:#26251F;--acc:#9A4A36;
+  --serif:SS4,serif;--sans:-apple-system,"SF Pro Text",Inter,sans-serif;--m:20px;--rail:0px;--gap:0px}
+html.dark{--bg:#1B1B1A;--p:#DCD8CF;--s:#A8A398;--t:#8C867B;--line:#33322E;--rule:#DCD8CF;--acc:#C98C78}
+html.B{--rail:58px;--gap:12px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--p);width:393px;font-family:var(--sans);-webkit-font-smoothing:antialiased}
+.status{height:54px;position:relative;font:600 17px/1 var(--sans)}
+.status .tm{position:absolute;left:50px;top:21px}
+.status .isl{position:absolute;left:50%;top:11px;width:124px;height:36px;margin-left:-62px;border-radius:20px;background:#000}
+.status svg{position:absolute;right:28px;top:20px}
+/* masthead: wordmark + edition line + compound rule */
+.mast{padding:4px var(--m) 0}
+.mrow{display:flex;align-items:center;justify-content:space-between}
+.wm{font:600 32px/38px var(--serif);letter-spacing:.09em;font-optical-sizing:auto;margin-left:-1px}
+.gear{width:22px;height:22px;color:var(--t)}
+.erow{display:flex;justify-content:space-between;align-items:baseline;margin-top:6px;padding-bottom:9px}
+.ed{font:600 15px/20px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.07em;font-size:17px}
+.ed .chev{color:var(--acc);font-family:var(--sans);font-variant-caps:normal;font-size:13px;margin-left:3px;position:relative;top:-1px}
+.date{font:400 13px/18px var(--sans);color:var(--t)}
+.rule2{margin:0 var(--m);border-top:1.5px solid var(--rule);height:4px;border-bottom:.5px solid var(--rule)}
+/* list */
+.item{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);column-gap:var(--gap);margin:0 var(--m);padding:15px 0 15px;border-top:.5px solid var(--line)}
+.first{border-top:0;padding-top:16px}
+.rail{font:500 12.5px/18px var(--sans);font-variant-numeric:tabular-nums;color:var(--t);padding-top:3px;white-space:nowrap}
+html.A .rail{display:none}html.A .item{display:block}
+.hl{margin:0;font:600 18.5px/24px var(--serif);font-optical-sizing:auto;text-wrap:balance;letter-spacing:-.003em}
+.meta{margin-top:5px;font:400 12.5px/17px var(--sans);font-variant-numeric:tabular-nums;color:var(--t)}
+.meta .lab{font-weight:500;white-space:nowrap}.meta .acc{color:var(--acc)}
+html.B .meta:empty{display:none}
+.div{margin:26px var(--m) 0;padding-top:7px;border-top:.75px solid var(--t);font:600 11.5px/16px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--t)}
+.div+.item{border-top:0}
+/* expanded */
+.item.open{padding-bottom:22px}
+.body{grid-column:2;margin-top:12px}
+.facts,.ctx,.note,.node{text-align:justify;hyphens:manual;font-variant-numeric:oldstyle-nums proportional-nums;font-optical-sizing:auto}
+.facts{margin:0;font:400 16px/24px var(--serif)}
+.lede{font-variant-caps:all-small-caps;letter-spacing:.05em}
+.ctx{margin:12px 0 0;font:400 14.5px/22px var(--serif);color:var(--s)}
+.ctx::before{content:"";display:block;width:28px;border-top:.75px solid var(--t);margin-bottom:10px}
+.note{margin:10px 0 0;font:italic 400 14.5px/22px var(--serif);color:var(--p)}
+.src{margin:12px 0 0;font:400 12.5px/17px var(--sans);color:var(--t)}
+.eu{margin-top:16px;padding-top:10px;border-top:.5px solid var(--line);font:600 11.5px/16px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--s)}
+.nodes{margin-top:10px}
+.nd{display:grid;grid-template-columns:var(--ndrail,0px) minmax(0,1fr);column-gap:var(--gap);margin-bottom:12px}
+.nd time{font:500 12.5px/18px var(--sans);font-variant-numeric:tabular-nums;color:var(--t)}
+html.A .nd{display:block}html.A .nd time{display:block;margin-bottom:1px}
+.node{font:400 14.5px/22px var(--serif);color:var(--s)}
+html.B .open .body{grid-column:1 / span 2;display:grid;grid-template-columns:var(--rail) minmax(0,1fr);column-gap:var(--gap)}
+html.B .open .body>*{grid-column:2}
+html.B .open .body .nodes{grid-column:1 / span 2}
+html.B .nd{--ndrail:var(--rail)}
+html.B .open .body::before{content:"";grid-column:1;grid-row:1 / span 20;justify-self:end;width:.5px;background:var(--line);margin-right:-6px}
+.end{padding:44px var(--m) 70px}.end i{display:block;width:8px;height:8px;background:var(--t)}
+</style></head>
+<body><div class="status"><span class="tm" id="stm"></span><span class="isl"></span>
+<svg width="78" height="13" viewBox="0 0 78 13" fill="currentColor"><rect x="0" y="8" width="3" height="5" rx="1"/><rect x="5" y="5.5" width="3" height="7.5" rx="1"/><rect x="10" y="3" width="3" height="10" rx="1"/><rect x="15" y="0" width="3" height="13" rx="1"/><path d="M31 3.2a9.5 9.5 0 0 1 13 0l-1.4 1.5a7.5 7.5 0 0 0-10.2 0zM33.7 6.1a5.6 5.6 0 0 1 7.6 0l-1.4 1.5a3.6 3.6 0 0 0-4.8 0zM37.5 9l1.9 2-1.9 2-1.9-2z"/><rect x="51" y="0.5" width="24" height="12" rx="3.5" fill="none" stroke="currentColor" opacity=".4"/><rect x="53" y="2.5" width="18" height="8" rx="2"/></svg></div>
+<header class="mast"><div class="mrow"><div class="wm">VERSO</div>
+<svg class="gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/><circle cx="15" cy="6" r="2.2" fill="var(--bg)"/><circle cx="8" cy="12" r="2.2" fill="var(--bg)"/><circle cx="17" cy="18" r="2.2" fill="var(--bg)"/></svg></div>
+<div class="erow"><span class="ed" id="ed"></span><span class="date" id="date"></span></div></header>
+<div class="rule2"></div>
+<main id="list"></main>
+<script>
+{
+const DATA = __DATA__;
+const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], DAY = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], MONL = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const P = s => { const m = s.match(/(\d+)-(\d+)-(\d+)T(\d+):(\d+)/); return new Date(+m[1], m[2]-1, +m[3], +m[4], +m[5]); };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const day0 = d => new Date(d.getFullYear(), d.getMonth(), d.getDate());
+window.render = ({ ed, dir, dark, open, h12 }) => {
+  document.documentElement.className = dir + (dark ? " dark" : "");
+  const hm = d => { const mm = String(d.getMinutes()).padStart(2,"0"); if (h12) return (d.getHours()%12||12) + ":" + mm + " " + (d.getHours()<12?"AM":"PM"); return String(d.getHours()).padStart(2,"0") + ":" + mm; };
+  const s = DATA[ed], now = P(s.now), items = s.items.slice().sort((a,b) => P(b.published_at) - P(a.published_at));
+  let rows = items.filter(i => now - P(i.published_at) < 864e5);
+  if (rows.length < 5) { const lb = items.filter(i => now - P(i.published_at) < 3*864e5); rows = lb.length ? lb.slice(0,5) : items.slice(0,1); }
+  document.getElementById("stm").textContent = hm(now).replace(/ (AM|PM)/, "");
+  document.getElementById("ed").innerHTML = esc(ed) + '<span class="chev">⌄</span>';
+  document.getElementById("date").textContent = DAY[now.getDay()] + ", " + MONL[now.getMonth()] + " " + now.getDate();
+  let html = "", last = 0, first = true;
+  for (const it of rows) {
+    const d = P(it.published_at), gap = Math.round((day0(now) - day0(d)) / 864e5);
+    if (gap > 0 && gap !== last) { html += `<div class="div">${gap === 1 ? "Yesterday" : MON[d.getMonth()] + " " + d.getDate()}</div>`; first = true; }
+    last = gap;
+    const L = []; if (it.corrected) L.push(["Corrected",1]); if (it.correction) L.push(["Correction",1]);
+    if (it.event_id && items.some(o => o.event_id === it.event_id && P(o.published_at) > P(it.published_at))) L.push(["Follow-up",0]);
+    const labs = dir === "B" ? L.map(([l,a]) => `<span class="lab${a?" acc":""}">${l}</span>`).join(" · ") : L.map(([l,a]) => `<span class="lab${a?" acc":""}"> · ${l}</span>`).join("");
+    const meta = `<span class="tm">${hm(d)}</span>${labs}`;
+    const isOpen = open === it.id;
+    let body = "";
+    if (isOpen) {
+      const w = it.facts.split(" "), lede = w.slice(0,4).join(" ").replace(/­/g,""), rest = w.slice(4).join(" ");
+      const nodes = (it.earlier_updates || []).slice().sort((a,b) => P(b.at) - P(a.at)).map(n => { const nd = P(n.at); const st = day0(nd) - day0(d) === 0 ? hm(nd) : MON[nd.getMonth()] + " " + nd.getDate() + ", " + hm(nd); return `<div class="nd"><time>${st}</time><div class="node">${esc(n.text)}</div></div>`; }).join("");
+      body = `<div class="body"><p class="facts"><span class="lede">${esc(lede)}</span> ${esc(rest)}</p>${it.context ? `<p class="ctx">${esc(it.context)}</p>` : ""}${it.correction_note ? `<p class="note">${esc(it.correction_note)}</p>` : ""}<div class="src">${it.sources.map(esc).join(" · ")}</div>${nodes ? `<div class="eu">Earlier updates</div><div class="nodes">${nodes}</div>` : ""}</div>`;
+    }
+    html += `<article class="item${first ? " first" : ""}${isOpen ? " open" : ""}" data-id="${it.id}"><div class="rail">${hm(d)}</div><div><h3 class="hl">${esc(it.headline)}</h3><div class="meta">${dir === "B" ? labs : meta}</div></div>${body}</article>`;
+    first = false;
+  }
+  html += '<div class="end"><i></i></div>';
+  document.getElementById("list").innerHTML = html;
+};
+}
+</script></body></html>
