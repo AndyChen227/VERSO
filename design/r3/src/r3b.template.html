@@ -92,6 +92,14 @@ html.v2 .nd time{display:block;margin:2px 0 0;line-height:18px}
 html.C .item.open{position:relative;border-top-color:var(--s)}
 html.C .item.open+.item,html.C .item.open+.div{border-top-color:var(--s)}
 html.C .item.open::before{content:"";position:absolute;left:-11px;top:17px;bottom:22px;width:1.5px;background:var(--s)}
+/* 展开标记变体（html.mk1–mk4；默认 = 第二轮的 1.5pt 竖线） */
+html.mk1 .item.open::before{width:.75px;background:var(--line)}
+html.mk2 .item.open::before{bottom:auto;height:48px;width:2px;background:var(--s)}
+html.mk3 .item.open::before{display:none}
+html.mk3 .item.open{border-top:1px solid var(--s)}html.mk3 .item.open+.item,html.mk3 .item.open+.div{border-top:1px solid var(--s)}
+html.mk4 .item.open::before{width:1px;background:linear-gradient(var(--s),var(--s) 48px,transparent 260px)}
+html.mk1 .item.open,html.mk2 .item.open,html.mk4 .item.open{border-top-color:var(--line)}
+html.mk1 .item.open+.item,html.mk2 .item.open+.item,html.mk4 .item.open+.item,html.mk1 .item.open+.div,html.mk2 .item.open+.div,html.mk4 .item.open+.div{border-top-color:var(--line)}
 .end{padding:44px var(--m) 70px}.end i{display:block;width:8px;height:8px;background:var(--t)}
 </style></head>
 <body><div class="status"><span class="tm" id="stm"></span><span class="isl"></span>
@@ -110,8 +118,8 @@ const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","
 const P = s => { const m = s.match(/(\d+)-(\d+)-(\d+)T(\d+):(\d+)/); return new Date(+m[1], m[2]-1, +m[3], +m[4], +m[5]); };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const day0 = d => new Date(d.getFullYear(), d.getMonth(), d.getDate());
-window.render = ({ ed, dir, dark, open, h12, v2, ts, mini }) => {
-  document.documentElement.className = dir + (v2 ? " v2" : "") + (dark ? " dark" : "");
+window.render = ({ ed, dir, dark, open, h12, v2, ts, mini, mk }) => {
+  document.documentElement.className = dir + (v2 ? " v2" : "") + (dark ? " dark" : "") + (mk ? " mk" + mk : "");
   document.documentElement.style.setProperty("--ts", ts || 1);
   document.getElementById("mast").classList.toggle("mini", !!mini);
   const hm = d => { const mm = String(d.getMinutes()).padStart(2,"0"); if (h12) return (d.getHours()%12||12) + ":" + mm + " " + (d.getHours()<12?"AM":"PM"); return String(d.getHours()).padStart(2,"0") + ":" + mm; };

@@ -543,6 +543,10 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 - Claude 倾向 C；两项（报头、展开框）可以单独选。Gemini 复核后也支持 C，补充：展开竖线起止锚点写进规格书；`⌄` 大小在真机上再对比。
 
 
+### D-27 选定方向 C；展开标记待优化（部分生效）
+- Andy爸爸 选定方向 C（居中报头），进入规格书 v1.4。
+- 反馈：展开后左侧 1.5pt 竖线太突兀，思路可以，需要优化。五种做法对比见 [design/r3/r3b2-marker.pdf](../../design/r3/r3b2-marker.pdf)（脚本 tools/r3b/build-mk.js、pdf-mk.py），待 Andy爸爸 选择。
+
 ---
 
 # Gemini 评审：R3b 方向样张（r3b-directions.pdf）
