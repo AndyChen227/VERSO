@@ -10,3 +10,4 @@
 | 2026-12-09 | [原型 v1 与高保真样稿](2026-12-10-prototype-v1-gemini.md) | Gemini | 已处理并复核通过，进入真机验证 |
 | 2026-12-10 | [原型 v1（Andy爸爸 真机反馈）](2026-12-10-prototype-v1-andy.md) | Andy爸爸 | 转入视觉方向研究（D-21） |
 | 2026-12-11 | [R3b 方向样张（两轮）](2026-12-11-r3b-gemini.md) | Gemini | 已处理；第二轮 Gemini 支持 C，待 Andy爸爸 选择（D-26） |
+| 2026-12-11 | [配色研究：Gemini 独立方案](2026-12-11-color-gemini.md) | Gemini | 已渲染并排比较，待 Gemini 交叉评审与 Andy爸爸 选择（D-28） |
