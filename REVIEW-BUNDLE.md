@@ -688,7 +688,7 @@ Andy爸爸 在 iPhone 上看到很多标题占三行，但我给 Gemini 的 16 �
 | --- | --- | --- | --- | --- | --- | --- |
 | Newsreader | Production Type（Google 委托） | 6–72 | 无 | 无 | 有 | 0 |
 | Source Serif 4 | Adobe | 8–60 | 有 | 有 | 有 | 0 |
-| Literata | TypeTogether（Google Play 图书用字） | 7–72 | 有 | 有 | 有 | 待测 |
+| Literata | TypeTogether（Google Play 图书用字） | 7–72 | 有 | 有 | 有 | 0 |
 
 这三款都是 SIL OFL 开源授权，可以免费内嵌进 App。
 
