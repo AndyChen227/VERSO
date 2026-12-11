@@ -1,0 +1,14 @@
+{
+ "firstScreen": 6,
+ "singleOpen": {
+  "tapped": "gl-05",
+  "headlineMovedPx": 0,
+  "revealShiftPx": 0,
+  "previousWasAbove": true,
+  "compensationPx": 666,
+  "headlineMovedApartFromRevealPx": 0,
+  "openCount": 1
+ },
+ "errors_light": [],
+ "errors_dark": []
+}

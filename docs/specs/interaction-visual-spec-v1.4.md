@@ -168,7 +168,7 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 
 | 状态 | 第一行 | 第二行 | 下方 | 右侧 |
 | --- | --- | --- | --- | --- |
-| 展开（列表在顶部） | 字标 `VERSO`，居中 | 版别与日期，居中：`NORTH AMERICA ⌄ · WED, DEC 9` | 双线：上 1.5pt、下 0.5pt，间隔 4pt，`text.primary` | 设置图标，与字标垂直居中对齐 |
+| 展开（列表在顶部） | 字标 `VERSO`，居中 | 版别与日期，居中：`NORTH AMERICA ⌄ · WED, DEC 9` | 双线：上 1.5pt、下 0.5pt，间隔 2pt，`text.primary` | 设置图标，与字标垂直居中对齐 |
 | 收缩（下滚后） | 隐藏 | 只保留版别 `NORTH AMERICA ⌄`，居中 | 一条 0.5pt 线，`text.primary` | 设置图标，与版别行垂直居中对齐 |
 
 - 字标上方距安全区 12pt。字标是品牌标识，字号固定，不随动态字体缩放（见第 8 节），始终一行。
@@ -241,6 +241,8 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 ## 8 英文字体与排印
 
 字标、报头、标题和正文使用 **Source Serif 4**（Adobe，SIL Open Font License，可变字体，含光学尺寸轴），随 App 内嵌（D-24）；时间、标签、日期分隔、信源等界面文字使用系统字体 SF Pro。Source Serif 4 通过 `UIFontMetrics` 绑定动态字体样式，随系统字号缩放。
+
+**字体文件**：内嵌 Source Serif 4 的正体可变字体（Roman）与斜体可变字体（Italic，用于更正说明），只保留拉丁字符与用到的 OpenType 特性（kern、liga、smcp、c2sc、onum、pnum、tnum、lnum），以控制安装包体积。
 
 **为什么内嵌**：系统衬线体 New York 字面较宽，是标题常占三行的主因；Source Serif 4 有小型大写与旧式数字，两端对齐时词距在三款候选中最紧（[r3a-fonts.pdf](../../design/r3/r3a-fonts.pdf)）。授权文件随字体一同打包。
 

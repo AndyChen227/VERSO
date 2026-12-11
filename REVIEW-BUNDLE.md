@@ -174,7 +174,7 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 
 | 状态 | 第一行 | 第二行 | 下方 | 右侧 |
 | --- | --- | --- | --- | --- |
-| 展开（列表在顶部） | 字标 `VERSO`，居中 | 版别与日期，居中：`NORTH AMERICA ⌄ · WED, DEC 9` | 双线：上 1.5pt、下 0.5pt，间隔 4pt，`text.primary` | 设置图标，与字标垂直居中对齐 |
+| 展开（列表在顶部） | 字标 `VERSO`，居中 | 版别与日期，居中：`NORTH AMERICA ⌄ · WED, DEC 9` | 双线：上 1.5pt、下 0.5pt，间隔 2pt，`text.primary` | 设置图标，与字标垂直居中对齐 |
 | 收缩（下滚后） | 隐藏 | 只保留版别 `NORTH AMERICA ⌄`，居中 | 一条 0.5pt 线，`text.primary` | 设置图标，与版别行垂直居中对齐 |
 
 - 字标上方距安全区 12pt。字标是品牌标识，字号固定，不随动态字体缩放（见第 8 节），始终一行。
@@ -247,6 +247,8 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 ## 8 英文字体与排印
 
 字标、报头、标题和正文使用 **Source Serif 4**（Adobe，SIL Open Font License，可变字体，含光学尺寸轴），随 App 内嵌（D-24）；时间、标签、日期分隔、信源等界面文字使用系统字体 SF Pro。Source Serif 4 通过 `UIFontMetrics` 绑定动态字体样式，随系统字号缩放。
+
+**字体文件**：内嵌 Source Serif 4 的正体可变字体（Roman）与斜体可变字体（Italic，用于更正说明），只保留拉丁字符与用到的 OpenType 特性（kern、liga、smcp、c2sc、onum、pnum、tnum、lnum），以控制安装包体积。
 
 **为什么内嵌**：系统衬线体 New York 字面较宽，是标题常占三行的主因；Source Serif 4 有小型大写与旧式数字，两端对齐时词距在三款候选中最紧（[r3a-fonts.pdf](../../design/r3/r3a-fonts.pdf)）。授权文件随字体一同打包。
 
@@ -1055,10 +1057,11 @@ Andy爸爸 在 iPhone 上看到很多标题占三行，但我给 Gemini 的 16 �
 
 | 目录 | 内容 | 状态 |
 | --- | --- | --- |
-| `prototypes/` | 可交互原型（规格书 v1.3 + 样本 v2）：`index.html` 由 `tools/build-prototype.py` 从 `src/index.template.html` 和 `docs/samples/*.json` 生成，勿直接编辑 | v1，待真机验证 |
-| `mockups/` | 高保真首页样稿截图（浅色 + 深色各 8 张），由原型导出 | v1 |
-| `r3/` | 视觉方向研究的 R3 样张（字体对比、方向样张） | R3a 已出 |
-| `fonts/` | 候选开源字体文件与 SIL OFL 授权 | Newsreader、Source Serif 4、Literata |
+| `prototypes/` | 可交互原型（规格书 v1.4 + 样本 v2）：`index.html` 由 `tools/build-prototype.py` 从 `src/index.template.html` 和 `docs/samples/*.json` 生成，勿直接编辑 | v2，待真机验证 |
+| `mockups/` | 原型截图。`v2/` 为当前版本（浅色 + 深色各 9 张，`tools/shoot-mockups.js` 生成，含单条展开补偿检查 `check.json`）；根目录为 v1 | v2 |
+| `r3/` | 视觉方向研究的 R3 样张（字体对比、方向样张、展开标记） | 完成 |
+| `color/` | 配色研究（双方方案并排） | 完成，选定 G1 |
+| `fonts/` | 开源字体文件与 SIL OFL 授权 | 选定 Source Serif 4；原型用其拉丁子集 `prototypes/src/fonts/SourceSerif4-subset.woff2` |
 | `tokens/` | 验证后定稿的 Design Tokens | 未开始 |
 
 ## 原型说明
@@ -1066,9 +1069,9 @@ Andy爸爸 在 iPhone 上看到很多标题占三行，但我给 Gemini 的 16 �
 - 评审用 PDF：`review/REVIEW-MOCKUPS.pdf`（由截图生成，`tools/build-review-mockups.py`）。
 - 打开方式：Claude 上的私有链接（见决策日志 D-18），或下载 `prototypes/index.html` 用 iPhone Safari 打开。
 - 三套版别对应三份样本；每套版别使用样本里的模拟设备时间（North America / Global 为 Dec 9 18:30，Europe 为 Dec 13 10:00）。
-- 已实现：双层报头随滚动连续收缩；版别原生风格下拉菜单与 0.25s 交叉淡化；手风琴多开、临界阻尼弹簧、正文淡入延迟；以被点击行为锚点的视口规则；4% 按压反馈（滚动即取消）；`Earlier updates` 时间线；元信息折行时行首 `·` 隐藏；日期分隔与 72 小时补足规则；`■` 结束；设置半屏面板（Appearance / Text Size / Language + 页脚）；深浅模式；Text Size xSmall–AX5；减弱动态效果；VoiceOver 标签。
-- 隐藏调参面板：在 iPhone 上长按眉标 `VERSO`，宽屏上点画面左侧按钮。可调展开 / 收起弹簧时长、正文淡入延迟、版别主行封顶字号、设置图标样式、`■` 对齐、12/24 小时制、首次离线 `No connection.` 状态。
-- 字体：Apple 设备上标题为 New York、正文为 SF Pro（系统字体，不内嵌）。其他设备用 Source Serif 4（SIL OFL，见 `src/fonts/`）和系统无衬线体代替，所以 `mockups/` 截图里的字形不是最终效果，字形须在 iPhone 上看。
+- 已实现（v2）：方向 C 居中报头与双线，随滚动收缩为居中单行；大字号下版别与日期自动分两行；G1 配色；Source Serif 4 内嵌；正文两端对齐 + 浏览器断词、导语小型大写、旧式数字，AX 字号回退左对齐；单条展开与上方补偿（实测被点击标题位移 0 像素），展开时左侧发丝竖线；EARLIER UPDATES 短线与 64pt 悬挂时间；其余同 v1（版别菜单、按压反馈、视口规则、日期分隔、72 小时补足、■、设置面板、深浅模式、xSmall–AX5、减弱动态效果、VoiceOver 标签）。
+- 隐藏调参面板：在 iPhone 上长按字标 `VERSO`，宽屏上点画面左侧按钮。可调弹簧时长、正文淡入延迟、版别行封顶字号、设置图标、`■` 对齐、12/24 小时制、首次离线状态。
+- 字体：衬线字体为真实的 Source Serif 4；界面文字在 Apple 设备上是 SF Pro，其他设备用系统无衬线体代替。更正说明的斜体在原型中由浏览器合成，App 会内嵌 Source Serif 4 Italic。
 - 与原生 App 的差异：字号缩放按正文比例近似，不是逐级的系统 Dynamic Type 表；版别菜单与设置面板是网页仿制；无“增强对比度”变体（色值未定）；新条目淡入（第 9 节）未模拟。
 
 ---

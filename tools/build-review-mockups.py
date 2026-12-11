@@ -3,16 +3,17 @@
 临时评审文件，正式图片以 design/mockups/ 为准。用法：python3 tools/build-review-mockups.py（需要 Playwright）"""
 import os, subprocess, json, base64, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-M = os.path.join(ROOT, "design/mockups")
+M = os.path.join(ROOT, "design/mockups/v2")
 PAGES = [
- ("01", "home-global", "Home · Global edition, busy day", "First screen at default text size (Large). Expanded two-layer masthead: VERSO eyebrow + “Global ⌄”; settings icon aligned with the edition line. Collapsed cards show headline + meta line only.", "§2 list rules · §3 card · §6 masthead · §8 type scale · §12 “at least 5 headlines on first screen”"),
- ("02", "expanded-full-card", "Full-load card gl-04 expanded", "Facts 117 words + context 43 words + sources + “Earlier updates” row. The card is taller than one screen, so the viewport moved only until the tapped headline sits just under the collapsed bar (anchor rule).", "§3 fields and spacing · §3.4 viewport rule · §4 follow-up first-sentence recap"),
- ("03", "earlier-updates", "gl-04 · Earlier updates opened", "Timeline of 4 earlier nodes, newest first, each with time (Medium, tertiary) + one paragraph (secondary). Same-day nodes show time only.", "§4 Earlier updates · §8 type for timeline"),
- ("04", "collapsed-header-yesterday", "Collapsed masthead + Yesterday divider (North America)", "After scrolling, the masthead collapses to one line “North America ⌄” with a hairline below; settings icon stays on the same line. Shows Corrected label (accent) and a Follow-up label (meta colour) on the original rail-strike card.", "§2 date dividers · §5 corrections · §6 collapsed state · §7 accent whitelist"),
- ("05", "quiet-day-end", "Quiet day end of list (Europe, Sun Dec 13 10:00)", "Only 3 items within 24 hours, so the list extends to 5 within the 72-hour limit, adding a “Dec 11” divider. The list ends with the ■ mark (leading). Top item shows a non-numeric minor Correction.", "§2 fallback (72 h, v1.3) · §2 end mark · §5 minor correction"),
- ("06", "edition-menu", "Edition pull-down menu", "Web imitation of the native iOS pull-down menu, opened under ⌄. Current edition carries a check mark. No accent colour inside the menu. On device, the native UIMenu will be used.", "§6 edition switching · §7 accent whitelist"),
- ("07", "settings", "Settings half sheet", "Medium-detent sheet with grabber, three items only: Appearance (System / Light / Dark), Text Size (single-colour slider, follows system by default), Language (English). Footer: “VERSO · Version 1.0 · Privacy Policy”.", "§6 settings · §7 colour"),
- ("08", "text-size-ax5", "Largest text size AX5 (Global)", "All text scaled to AX5 by body ratio (approximation of Dynamic Type). Edition line capped at 48 pt; no truncation; meta line stays readable.", "§8 large sizes · §10 accessibility · §12 AX1–AX5 wrapping"),
+ ("01", "home-global", "Home · Global edition", "Direction C masthead: centred VERSO wordmark (fixed size), centred edition + date row in small caps, 1.5 + 0.5 pt double rule. G1 palette. Headlines Source Serif 4 Semibold 18.5/24, meta SF Pro 12.5/17.", "§6 masthead · §7 colour · §8 type scale · §12 first screen"),
+ ("02", "expanded", "gl-04 expanded (single-open)", "Lede in small caps (up to 3 words), justified body with hyphenation and old-style figures, context with 28 pt short rule, sources, EARLIER UPDATES with short rule. 0.75 pt hairline marker in the left margin while open.", "§3 single-open and expanded marker · §8 text rules"),
+ ("03", "earlier-updates", "gl-04 · Earlier updates opened", "Timeline with node times hung in a 64 pt column; cross-day times would split into two lines.", "§4 Earlier updates · §8"),
+ ("04", "collapsed-header-yesterday", "Collapsed masthead + Yesterday (North America)", "After scrolling, the masthead collapses to one centred edition line with a 0.5 pt rule; settings icon stays right. Correction / Corrected in accent; Follow-up in meta colour. Divider with 0.75 pt rule above.", "§2 dividers · §5 corrections · §6 collapsed state · §7 accent whitelist"),
+ ("05", "quiet-day-end", "Quiet day end (Europe)", "First item open: minor correction note in italic (synthesized italic in this prototype). 72-hour fallback adds the Dec 11 divider; list ends with ■.", "§2 fallback · §5 minor correction"),
+ ("06", "edition-menu", "Edition pull-down menu", "Web imitation of the native iOS pull-down menu.", "§6 edition switching"),
+ ("07", "settings", "Settings half sheet", "Unchanged from v1 apart from colours.", "§6 settings"),
+ ("08", "text-size-ax3", "Text size AX3 (North America)", "Edition row capped (prototype control, default 26 pt); date moves to its own centred line; body falls back to left alignment at AX sizes.", "§6 large sizes · §8 AX fallback"),
+ ("09", "text-size-xxxl", "Text size xxxLarge (North America)", "The first size where the masthead splits into two centred lines.", "§6 · §12"),
 ]
 def b64(p): return base64.b64encode(open(p, "rb").read()).decode()
 today = datetime.date.today().isoformat()
@@ -33,9 +34,9 @@ table{border-collapse:collapse;margin-top:4mm;font-size:10pt}td{border-top:0.3mm
 .warn{border-left:1mm solid #9A4A36;padding-left:4mm}"""
 html = [f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{css}</style></head><body>",
  "<section class='cover'><h1>VERSO · High-fidelity mockups for review</h1>",
- f"<p>Prototype v1 (after review round 1, decision D-19) · Spec v1.3 · Sample set v2 · Generated {today} from repository commit {commit}.</p>",
- "<p>Temporary review file. The source images are in <b>design/mockups/</b> of the VERSO repository; the interactive prototype source is in <b>design/prototypes/</b>. Each page shows one screen in light mode (left) and dark mode (right), at iPhone 393 × 852 pt.</p>",
- "<p class='warn'><b>Fonts:</b> these screenshots were rendered without Apple’s New York and SF Pro. Headlines use Source Serif 4 and text uses Inter as stand-ins. Do not review letterforms; they are verified on iPhone.</p>",
+ f"<p>Prototype v2 · Spec v1.4 draft · Sample set v2 · Generated {today} from repository commit {commit}.</p>",
+ "<p>Temporary review file. The source images are in <b>design/mockups/v2/</b> of the VERSO repository; the interactive prototype source is in <b>design/prototypes/</b>. Each page shows one screen in light mode (left) and dark mode (right), at iPhone 393 × 852 pt.</p>",
+ "<p class='warn'><b>Fonts:</b> Source Serif 4 is the real embedded font. Interface text (times, labels, sources) uses Inter as a stand-in for SF Pro. Hyphenation here comes from the browser; on iPhone it comes from TextKit and will differ slightly.</p>",
  "<p class='warn'><b>Content:</b> all news items are fictional sample content, not real news. Sources are placeholder names.</p>",
  "<table>" + "".join(f"<tr><td><b>{n}</b></td><td>{t}</td></tr>" for n, _, t, _, _ in PAGES) + "</table></section>"]
 for n, slug, title, what, spec in PAGES:
