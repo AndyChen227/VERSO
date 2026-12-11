@@ -121,3 +121,9 @@
 ### D-20 原型复核通过，进入真机验证（生效）
 - Gemini 复核修订后的截图，确认无新的必改项，可以进入真机验证。
 - Andy爸爸 按 [design/DEVICE-TEST.md](../../design/DEVICE-TEST.md) 在 iPhone 上实测第 12 节各项，结果回来后定稿 Design Tokens，发布规格书下一版。
+
+### D-21 原型 v1 真机反馈：先研究视觉方向（生效）
+- Andy爸爸 反馈 5 条，见 [评审记录](../reviews/2026-12-10-prototype-v1-andy.md)。最优先：现有视觉作为功能性 App 尚可，但不足以“眼前一亮”、作为核心卖点。
+- 决定：暂停出新版本，Claude 与 Gemini 先做视觉方向研究，步骤与分工见 [docs/research/visual-direction/](../research/visual-direction/README.md)。
+- 交互改动（Andy爸爸 决定）：每次最多只有一条新闻展开；点击已展开的条目收回；展开另一条时前一条自动收回。推翻规格书第 3 节“允许多条同时展开”，在下一版规格书中修改。
+- 待处理：标题过大常占三行；行尾参差不齐，希望每行长度接近；标题与正文字号重新商榷。
