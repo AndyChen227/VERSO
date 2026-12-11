@@ -164,3 +164,4 @@
 - Andy爸爸 要求研究整体配色是否有优化空间，并与 Gemini 一起找更好的方案。做法：双方先独立出方案，再用同一版面原样渲染并排比较。
 - Claude 方案见 [design/color/color-study.pdf](../../design/color/color-study.pdf)：K1 新闻纸、K2 骨白与牛血红、K3 冷墨、K4 刊头红（K2 + 字标用点缀色，需修改“点缀色白名单”）。Claude 倾向 K4，其次 K2。
 - Gemini 独立方案 G1（瑞士矿物棉纸与深印墨）、G2（牛津象牙纸与普鲁士蓝）已原样渲染进同一份 PDF，见 [评审记录](../reviews/2026-12-11-color-gemini.md)。G1 与 Claude 的 K2 几乎相同。待交叉评审与 Andy爸爸 选择。
+- 交叉评审：Gemini 支持深色纸 #181817、否决 K4 刊头红、淘汰 G2。Claude 同意 #181817 与淘汰 G2；建议直接采用 G1 原值作为定稿配色；刊头是否用红色交 Andy爸爸 决定。
