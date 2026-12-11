@@ -548,6 +548,11 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 - 反馈：展开后左侧 1.5pt 竖线太突兀，思路可以，需要优化。五种做法对比见 [design/r3/r3b2-marker.pdf](../../design/r3/r3b2-marker.pdf)（脚本 tools/r3b/build-mk.js、pdf-mk.py），待 Andy爸爸 选择。
 - Andy爸爸 选定 ①：展开时左侧页边保留贯穿全条的竖线，但改为 0.75pt、分隔线颜色（浅色 #DDD6C8、深色 #45433D）；上下边线不加深。
 
+### D-28 开始整体配色研究（进行中）
+- Andy爸爸 要求研究整体配色是否有优化空间，并与 Gemini 一起找更好的方案。做法：双方先独立出方案，再用同一版面原样渲染并排比较。
+- Claude 方案见 [design/color/color-study.pdf](../../design/color/color-study.pdf)：K1 新闻纸、K2 骨白与牛血红、K3 冷墨、K4 刊头红（K2 + 字标用点缀色，需修改“点缀色白名单”）。Claude 倾向 K4，其次 K2。
+- 待 Gemini 独立方案，之后并排比较，交 Andy爸爸 选择。
+
 ---
 
 # Gemini 评审：R3b 方向样张（r3b-directions.pdf）

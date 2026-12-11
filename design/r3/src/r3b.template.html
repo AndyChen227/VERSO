@@ -100,6 +100,7 @@ html.mk3 .item.open{border-top:1px solid var(--s)}html.mk3 .item.open+.item,html
 html.mk4 .item.open::before{width:1px;background:linear-gradient(var(--s),var(--s) 48px,transparent 260px)}
 html.mk1 .item.open,html.mk2 .item.open,html.mk4 .item.open{border-top-color:var(--line)}
 html.mk1 .item.open+.item,html.mk2 .item.open+.item,html.mk4 .item.open+.item,html.mk1 .item.open+.div,html.mk2 .item.open+.div,html.mk4 .item.open+.div{border-top-color:var(--line)}
+html.brand .wm{color:var(--acc)}
 .end{padding:44px var(--m) 70px}.end i{display:block;width:8px;height:8px;background:var(--t)}
 </style></head>
 <body><div class="status"><span class="tm" id="stm"></span><span class="isl"></span>
@@ -118,9 +119,12 @@ const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","
 const P = s => { const m = s.match(/(\d+)-(\d+)-(\d+)T(\d+):(\d+)/); return new Date(+m[1], m[2]-1, +m[3], +m[4], +m[5]); };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const day0 = d => new Date(d.getFullYear(), d.getMonth(), d.getDate());
-window.render = ({ ed, dir, dark, open, h12, v2, ts, mini, mk }) => {
+window.render = ({ ed, dir, dark, open, h12, v2, ts, mini, mk, pal }) => {
   document.documentElement.className = dir + (v2 ? " v2" : "") + (dark ? " dark" : "") + (mk ? " mk" + mk : "");
   document.documentElement.style.setProperty("--ts", ts || 1);
+  for (const k of ["bg","p","s","t","line","acc"]) document.documentElement.style.removeProperty("--" + k); document.documentElement.style.removeProperty("--rule");
+  document.documentElement.classList.toggle("brand", !!(pal && pal.brand));
+  if (pal) { for (const [k,v] of Object.entries(pal)) if (k !== "brand") document.documentElement.style.setProperty("--" + k, v); document.documentElement.style.setProperty("--rule", pal.p); }
   document.getElementById("mast").classList.toggle("mini", !!mini);
   const hm = d => { const mm = String(d.getMinutes()).padStart(2,"0"); if (h12) return (d.getHours()%12||12) + ":" + mm + " " + (d.getHours()<12?"AM":"PM"); return String(d.getHours()).padStart(2,"0") + ":" + mm; };
   const s = DATA[ed], now = P(s.now), items = s.items.slice().sort((a,b) => P(b.published_at) - P(a.published_at));

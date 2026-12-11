@@ -1,0 +1,103 @@
+{
+ "K0": {
+  "name": "现行（v1.3）",
+  "by": "Claude",
+  "light": {
+   "bg": "#F5F1E8",
+   "p": "#26251F",
+   "s": "#5A564D",
+   "t": "#6F695E",
+   "line": "#DDD6C8",
+   "acc": "#9A4A36"
+  },
+  "dark": {
+   "bg": "#1B1B1A",
+   "p": "#DCD8CF",
+   "s": "#A8A398",
+   "t": "#8C867B",
+   "line": "#45433D",
+   "acc": "#C98C78"
+  }
+ },
+ "K1": {
+  "name": "新闻纸 Newsprint",
+  "by": "Claude",
+  "light": {
+   "bg": "#F3F1EC",
+   "p": "#1E1D1A",
+   "s": "#55524B",
+   "t": "#6B675F",
+   "line": "#DAD6CD",
+   "acc": "#A13D2B"
+  },
+  "dark": {
+   "bg": "#161615",
+   "p": "#E3E0D8",
+   "s": "#A9A59C",
+   "t": "#8D897F",
+   "line": "#42403B",
+   "acc": "#D08A72"
+  }
+ },
+ "K2": {
+  "name": "骨白与牛血红 Bone & Oxblood",
+  "by": "Claude",
+  "light": {
+   "bg": "#F8F6F1",
+   "p": "#1A1917",
+   "s": "#4F4C46",
+   "t": "#6A665E",
+   "line": "#E2DED5",
+   "acc": "#8C2F2A"
+  },
+  "dark": {
+   "bg": "#111110",
+   "p": "#E8E4DB",
+   "s": "#ADA89D",
+   "t": "#8E897E",
+   "line": "#3D3B37",
+   "acc": "#D48E7E"
+  }
+ },
+ "K3": {
+  "name": "冷墨 Cool Ink",
+  "by": "Claude",
+  "light": {
+   "bg": "#F5F5F2",
+   "p": "#1B2028",
+   "s": "#4D545E",
+   "t": "#656B74",
+   "line": "#DCDDD8",
+   "acc": "#A8432F"
+  },
+  "dark": {
+   "bg": "#15171A",
+   "p": "#E2E4E6",
+   "s": "#A6ABB2",
+   "t": "#868C94",
+   "line": "#3B3F46",
+   "acc": "#E0907A"
+  }
+ },
+ "K4": {
+  "name": "刊头红 Masthead Red（K2 + 字标用点缀色）",
+  "by": "Claude",
+  "brand": true,
+  "light": {
+   "bg": "#F8F6F1",
+   "p": "#1A1917",
+   "s": "#4F4C46",
+   "t": "#6A665E",
+   "line": "#E2DED5",
+   "acc": "#8C2F2A"
+  },
+  "dark": {
+   "bg": "#111110",
+   "p": "#E8E4DB",
+   "s": "#ADA89D",
+   "t": "#8E897E",
+   "line": "#3D3B37",
+   "acc": "#D48E7E"
+  }
+ }
+}
