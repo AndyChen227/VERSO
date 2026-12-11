@@ -521,6 +521,10 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 - R3a 字体对比样张：Newsreader、Source Serif 4、Literata 三款 SIL OFL 字体同版对比，见 [design/r3/r3a-fonts.pdf](../../design/r3/r3a-fonts.pdf)。字体文件与授权存放在 `design/fonts/`。
 - Claude 倾向 Source Serif 4：有小型大写和旧式数字，两端对齐后词距最紧。待 Andy爸爸 选定。
 
+### D-23 正文两端对齐（生效）
+- Andy爸爸 选定第 3 条反馈的 C 方案：核心事实、背景等正文两端对齐 + 自动断词，左右齐平；接受部分行词距被拉大的代价。标题仍左对齐、不断词。下一版规格书第 8 节照改。
+- 字体尚未选定。
+
 ---
 
 # 评审记录 · 原型 v1 · Andy爸爸 真机反馈
