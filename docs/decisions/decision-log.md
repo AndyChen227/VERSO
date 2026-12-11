@@ -127,3 +127,8 @@
 - 决定：暂停出新版本，Claude 与 Gemini 先做视觉方向研究，步骤与分工见 [docs/research/visual-direction/](../research/visual-direction/README.md)。
 - 交互改动（Andy爸爸 决定）：每次最多只有一条新闻展开；点击已展开的条目收回；展开另一条时前一条自动收回。推翻规格书第 3 节“允许多条同时展开”，在下一版规格书中修改。
 - 待处理：标题过大常占三行；行尾参差不齐，希望每行长度接近；标题与正文字号重新商榷。
+
+### D-22 R2 收敛，开始 R3a 字体对比（生效）
+- Andy爸爸 确认 R2 结论（转来 Gemini 的同意意见）：内嵌开源新闻衬线体，与报头、分级规则线、留白成套设计；标题 18–19pt、正文约 16pt；正文对齐方式改进（反馈第 3 条）；单条展开、其余不变暗；放弃聚光灯和 FT 鲑鱼粉；颜色不作为本轮变量。
+- R3a 字体对比样张：Newsreader、Source Serif 4、Literata 三款 SIL OFL 字体同版对比，见 [design/r3/r3a-fonts.pdf](../../design/r3/r3a-fonts.pdf)。字体文件与授权存放在 `design/fonts/`。
+- Claude 倾向 Source Serif 4：有小型大写和旧式数字，两端对齐后词距最紧。待 Andy爸爸 选定。

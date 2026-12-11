@@ -1,0 +1,1 @@
+{ "name": "verso-tools", "private": true, "description": "VERSO 样张生成脚本的依赖（Playwright 用系统预装版本）", "dependencies": { "hyphen": "1.10.6" } }

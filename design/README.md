@@ -4,6 +4,8 @@
 | --- | --- | --- |
 | `prototypes/` | 可交互原型（规格书 v1.3 + 样本 v2）：`index.html` 由 `tools/build-prototype.py` 从 `src/index.template.html` 和 `docs/samples/*.json` 生成，勿直接编辑 | v1，待真机验证 |
 | `mockups/` | 高保真首页样稿截图（浅色 + 深色各 8 张），由原型导出 | v1 |
+| `r3/` | 视觉方向研究的 R3 样张（字体对比、方向样张） | R3a 已出 |
+| `fonts/` | 候选开源字体文件与 SIL OFL 授权 | Newsreader、Source Serif 4、Literata |
 | `tokens/` | 验证后定稿的 Design Tokens | 未开始 |
 
 ## 原型说明

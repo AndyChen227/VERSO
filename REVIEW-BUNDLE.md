@@ -516,6 +516,11 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 - 交互改动（Andy爸爸 决定）：每次最多只有一条新闻展开；点击已展开的条目收回；展开另一条时前一条自动收回。推翻规格书第 3 节“允许多条同时展开”，在下一版规格书中修改。
 - 待处理：标题过大常占三行；行尾参差不齐，希望每行长度接近；标题与正文字号重新商榷。
 
+### D-22 R2 收敛，开始 R3a 字体对比（生效）
+- Andy爸爸 确认 R2 结论（转来 Gemini 的同意意见）：内嵌开源新闻衬线体，与报头、分级规则线、留白成套设计；标题 18–19pt、正文约 16pt；正文对齐方式改进（反馈第 3 条）；单条展开、其余不变暗；放弃聚光灯和 FT 鲑鱼粉；颜色不作为本轮变量。
+- R3a 字体对比样张：Newsreader、Source Serif 4、Literata 三款 SIL OFL 字体同版对比，见 [design/r3/r3a-fonts.pdf](../../design/r3/r3a-fonts.pdf)。字体文件与授权存放在 `design/fonts/`。
+- Claude 倾向 Source Serif 4：有小型大写和旧式数字，两端对齐后词距最紧。待 Andy爸爸 选定。
+
 ---
 
 # 评审记录 · 原型 v1 · Andy爸爸 真机反馈
@@ -563,6 +568,15 @@ VERSO 是一个帮用户省时间的克制工具，界面要像一份印刷精�
 - 双方都要独立回答：VERSO 的“一个记忆点”应该是什么（报头？字体？版面构成？节奏？）。
 
 R1 报告存放：`claude-r1.md`、`gemini-r1.md`（本目录）。
+
+## 进度
+
+| 阶段 | 状态 | 文件 |
+| --- | --- | --- |
+| R1 | 完成 | [gemini-r1.md](gemini-r1.md)、[claude-r1.md](claude-r1.md) |
+| R2 | 完成，Andy爸爸 确认（D-22） | [gemini-r2.md](gemini-r2.md)、[claude-r2.md](claude-r2.md) |
+| R3a 字体对比 | 样张已出，待选字体 | [design/r3/r3a-fonts.pdf](../../../design/r3/r3a-fonts.pdf)，数据 `design/r3/r3a-stats.json`，脚本 `tools/r3a/` |
+| R3b 方向样张 | 未开始 | |
 
 ---
 
@@ -925,12 +939,24 @@ Andy爸爸 在 iPhone 上看到很多标题占三行，但我给 Gemini 的 16 �
 
 ---
 
+## 附：Gemini 对 claude-r2.md 的回应（2026-12-10 晚，原样摘录要点）
+
+- 字体候选：完全同意锁定 Newsreader（对照组）、Source Serif 4、Literata 三款 OFL 字体。提醒：Literata 字宽略大，R3a 要同时标出 353pt 和 301pt 两种栏宽下 46 条样本的行数分布。
+- (a) 纸色控制变量：同意，R3a、R3b 沿用 #F5F1E8，矿物棉纸 #F6F4EE 作为底部色条单独对比。
+- (b) 报头字标：同意先用选定字体排 VERSO 字样。
+- (c) 断词统计：同意 iOS 无法硬性限制连续断词，R3b 附实测统计。
+- R3 分两步：完全支持。“R2 辩论已全部收敛，请直接开始制作 R3a 样张。”
+
+---
+
 # 设计
 
 | 目录 | 内容 | 状态 |
 | --- | --- | --- |
 | `prototypes/` | 可交互原型（规格书 v1.3 + 样本 v2）：`index.html` 由 `tools/build-prototype.py` 从 `src/index.template.html` 和 `docs/samples/*.json` 生成，勿直接编辑 | v1，待真机验证 |
 | `mockups/` | 高保真首页样稿截图（浅色 + 深色各 8 张），由原型导出 | v1 |
+| `r3/` | 视觉方向研究的 R3 样张（字体对比、方向样张） | R3a 已出 |
+| `fonts/` | 候选开源字体文件与 SIL OFL 授权 | Newsreader、Source Serif 4、Literata |
 | `tokens/` | 验证后定稿的 Design Tokens | 未开始 |
 
 ## 原型说明

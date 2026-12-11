@@ -29,3 +29,12 @@
 - 双方都要独立回答：VERSO 的“一个记忆点”应该是什么（报头？字体？版面构成？节奏？）。
 
 R1 报告存放：`claude-r1.md`、`gemini-r1.md`（本目录）。
+
+## 进度
+
+| 阶段 | 状态 | 文件 |
+| --- | --- | --- |
+| R1 | 完成 | [gemini-r1.md](gemini-r1.md)、[claude-r1.md](claude-r1.md) |
+| R2 | 完成，Andy爸爸 确认（D-22） | [gemini-r2.md](gemini-r2.md)、[claude-r2.md](claude-r2.md) |
+| R3a 字体对比 | 样张已出，待选字体 | [design/r3/r3a-fonts.pdf](../../../design/r3/r3a-fonts.pdf)，数据 `design/r3/r3a-stats.json`，脚本 `tools/r3a/` |
+| R3b 方向样张 | 未开始 | |
