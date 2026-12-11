@@ -19,12 +19,15 @@ Gemini CLI 装在 Andy爸爸 的 Mac 上，已登录。在仓库根目录运行�
 > **只在 Mac 上调用**：仅当工作目录是 Andy爸爸 Mac 上的 `~/Desktop/Andy-AA/VERSO` 时才调用 `gemini`。云端或其他电脑上的线程没有 Gemini CLI，不要调用；需要 Gemini 评审时，请交给 Mac 上的线程。
 
 ```bash
-# 深度评审（默认模型）
-gemini -p "你是 VERSO 项目的审美评审。请读 docs/specs/xxx.md 和 design/xxx.pdf，按 必改 / 建议 / 认可 三类给出意见，每条注明文件与位置。"
+# 评审：用 @路径 把文件直接附进提示，一次请求完成
+gemini -m gemini-3.6-flash -p "你是 VERSO 项目的审美评审……（要求）
+@docs/specs/xxx.md @design/mockups/v2/01-home-global-light.png"
 
-# 快速确认、小问题
+# 额度不够或快速确认时
 gemini -m gemini-3.5-flash-lite -p "……"
 ```
+
+额度说明（Gemini API 免费层，2026-12-11 实测）：Pro 系列额度为 0，不可用；CLI 默认的 Flash 每天约 20 次请求，让 Gemini 自己用工具逐个读文件会很快耗尽。所以优先用 `@路径` 附件，图片只附需要的几张，避免超出每分钟输入量限制。
 
 调用要点：
 
